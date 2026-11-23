@@ -781,5 +781,13 @@
     "aliases": [
       "gemini 4 neon"
     ]
+  },
+  {
+    "id": "inkling-2-mini",
+    "name": "Inkling 2 Mini",
+    "vendor": "Thinking Machines",
+    "aliases": [
+      "inkling 2 mini"
+    ]
   }
 ]
