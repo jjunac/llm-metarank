@@ -789,5 +789,15 @@
     "aliases": [
       "inkling 2 mini"
     ]
+  },
+  {
+    "id": "ernie-5-5-flash",
+    "name": "ERNIE 5.5 Flash",
+    "vendor": "Baidu",
+    "releaseDate": "2026-11-23",
+    "openWeights": true,
+    "aliases": [
+      "ernie 5 5 flash"
+    ]
   }
 ]
