@@ -34,7 +34,7 @@ one relative score. The site is pre-rendered with Astro and has no backend.
 | ARC-AGI-3 | Agentic, Reasoning | Interactive environment score |
 | Code Arena — WebDev | Coding | Human preference Elo |
 | MCP Atlas | Agentic | Tool-use / MCP score |
-| CursorBench 4.0 | Coding, Agentic | Task score in Cursor's harness |
+| CursorBench | Coding, Agentic | Task score in Cursor's harness |
 | τ³-Banking | Agentic | Pass^1, standard v1.0.1 AllTools / GPT-5.2 text cohort |
 | FrontierMath Tiers 1–3 v2 | Reasoning | Private-set accuracy, task version 2.0.0 |
 
@@ -94,9 +94,12 @@ meta(m) = Σ w_s × percentile(s, m) / Σ w_s
 
 ### Versioned source cohorts
 
-- **CursorBench:** v4.0 only. This is a private, vendor-run benchmark in Cursor's harness, not a
-  harness-neutral model comparison. All reported efforts are retained; the best score and its
-  same-configuration average task cost are selected. Responsive table copies are deduplicated.
+- **CursorBench:** tracks the currently published version from the leaderboard page (the version and
+  task-release date are parsed from the page heading and matching changelog entry, while table
+  schema and cost-methodology wording remain guarded). This is a private, vendor-run benchmark in
+  Cursor's harness, not a harness-neutral model comparison. All reported efforts are retained; the
+  best score and its same-configuration average task cost are selected. Responsive table copies are
+  deduplicated.
 - **τ³-Banking:** standard text submissions with v1.0.1 grading, AllTools retrieval, the GPT-5.2
   user simulator, unmodified prompts and no omitted questions. Other retrieval setups, custom
   agents, legacy/core domains and voice runs are excluded. Pass^1 is already a percentage; pass^2–4
@@ -113,7 +116,7 @@ product recommendation, or a cost/value score.
 
 Costs stay separate from capability ranks. The matched-basket view computes a separate frontier for
 every supported combination of mean-cost sources. The default overall basket is currently
-**LiveBench + CursorBench**, tied for the most eligible models at build time. Artificial Analysis v5.0
+**LiveBench + Terminal-Bench**, the basket with the most eligible models at build time. Artificial Analysis v5.0
 scores are collected, but its costs are excluded until the new methodology is audited; v4.3.2 costs
 are not reused with newer scores. A model needs usable paired score/cost observations for every
 source in the selected basket. The overall view also supports a single benchmark, including
@@ -137,10 +140,10 @@ for audit but are not plotted.
 
 | Overall basket | Eligible models | Non-dominated |
 |---|---:|---:|
-| LiveBench + CursorBench (default) | 13 | 7 |
-| Terminal-Bench + CursorBench | 13 | 5 |
-| LiveBench + Terminal-Bench | 12 | 5 |
-| LiveBench + Terminal-Bench + CursorBench | 8 | 5 |
+| LiveBench + Terminal-Bench (default) | 22 | 5 |
+| LiveBench + CursorBench | 11 | 4 |
+| Terminal-Bench + CursorBench | 7 | 3 |
+| LiveBench + Terminal-Bench + CursorBench | 6 | 3 |
 
 The counts above reflect the current dataset; `npm run data:check` prints the same table. In addition,
 the overall view can show any single cost-bearing benchmark on its own; these single-benchmark
@@ -225,7 +228,8 @@ HTTP `Last-Modified`). Scale uses the latest published result timestamp or page 
 selected leaderboard variant, not unrelated metadata or another benchmark tab. Model release dates
 are not treated as result dates. When an update date is unknown, the site labels the date as fetched.
 
-CursorBench's changelog is not used as a leaderboard result date. τ³-Banking's update date uses only
+CursorBench's changelog is not used as a leaderboard result date (only the matching version's task
+release entry sets `benchmarkRelease`). τ³-Banking's update date uses only
 the selected cohort's evaluation/submission dates, not updates to voice or other retrieval runs.
 FrontierMath uses selected run start dates, not model publication dates or unrelated benchmark runs.
 

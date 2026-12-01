@@ -1,25 +1,46 @@
 import * as cheerio from "cheerio";
 import type { RawEntry } from "../types.js";
-import { cleanText } from "../util.js";
+import { cleanText, findDate } from "../util.js";
 import { reportedTaskCost } from "./cost.js";
 
 export const CURSORBENCH_URL = "https://cursor.com/cursorbench";
-export const CURSORBENCH_VERSION = "4.0";
-export const CURSORBENCH_RELEASE = "2026-09-10";
+
+function extractReleaseDate($: cheerio.CheerioAPI, version: string): string | undefined {
+  const expected = `CursorBench ${version}`;
+  for (const section of $("section").toArray()) {
+    // Only inspect leaf changelog sections so an outer wrapper's first <time> is never borrowed.
+    if ($(section).find("section").length > 0) continue;
+    const matchesVersion = $(section)
+      .find("li")
+      .toArray()
+      .some((item) => {
+        const clone = $(item).clone();
+        clone.children("ul, ol").remove();
+        return cleanText(clone.text()) === expected;
+      });
+    if (!matchesVersion) continue;
+    const dateAttr = $(section).find("time").first().attr("datetime") ?? "";
+    return findDate(dateAttr) ?? findDate(cleanText($(section).find("h3").first().text()));
+  }
+  return undefined;
+}
 
 export function parseCursorBench(
   html: string,
   fetchedAt: string,
-): { entries: RawEntry[]; warnings: string[] } {
+): { version: string; benchmarkRelease?: string; entries: RawEntry[]; warnings: string[] } {
   const $ = cheerio.load(html);
   const heading = cleanText($("h1").first().text());
-  if (heading !== `CursorBench ${CURSORBENCH_VERSION}`) {
-    throw new Error(`CursorBench: expected version ${CURSORBENCH_VERSION}, found "${heading}"`);
+  const versionMatch = heading.match(/^CursorBench\s+(\d+(?:\.\d+)*)$/);
+  if (!versionMatch) {
+    throw new Error(`CursorBench: unexpected heading "${heading}"`);
   }
+  const version = versionMatch[1];
 
   // The source explicitly describes an average repriced from observed task token usage.
   // A cost column alone is not enough to assume its statistic or calculation.
   $("script, style").remove();
+  const benchmarkRelease = extractReleaseDate($, version);
   const verifiedCostMethod = /avg(?:erage)?\s+cost\s*\/\s*task\s+is computed by applying/i.test($("body").text());
   const byName = new Map<string, RawEntry>();
   let tables = 0;
@@ -47,7 +68,7 @@ export function parseCursorBench(
       if (score < 0 || score > 100) throw new Error(`CursorBench: invalid score for ${rawName}`);
       const cost = verifiedCostMethod && costIndex >= 0 ? reportedTaskCost(cells[costIndex] ?? "", {
         statistic: "mean", sourceUrl: CURSORBENCH_URL, fetchedAt,
-        scope: `CursorBench ${CURSORBENCH_VERSION} · average model token cost per task`,
+        scope: `CursorBench ${version} · average model token cost per task`,
       }) : undefined;
       if (cost) {
         cost.method = "usage-estimate";
@@ -64,9 +85,9 @@ export function parseCursorBench(
       const entry: RawEntry = {
         rawName, score,
         variant: rawName.match(/\s(Extra High|High|Medium|Low|Minimal|Max)$/i)?.[1],
-        harness: `Cursor · CursorBench ${CURSORBENCH_VERSION}`,
+        harness: `Cursor · CursorBench ${version}`,
         url: CURSORBENCH_URL,
-        runId: `cursorbench-${CURSORBENCH_VERSION}:${rawName}`,
+        runId: `cursorbench-${version}:${rawName}`,
         cost,
         costUnavailableReason: cost ? undefined : "No verified numeric average USD/task was published for this configuration.",
         extra: { tokensPerTask: count(tokensIndex), stepsPerTask: count(stepsIndex) },
@@ -83,6 +104,8 @@ export function parseCursorBench(
   if (!tables || !byName.size) throw new Error("CursorBench: no model score table found");
   const entries = [...byName.values()];
   return {
+    version,
+    benchmarkRelease,
     entries,
     warnings: entries.some((entry) => !entry.cost) ? ["Some CursorBench average task costs are unavailable; token prices were not substituted."] : [],
   };

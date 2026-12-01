@@ -212,7 +212,7 @@
   },
   {
     "id": "cursorbench",
-    "name": "CursorBench 4.0",
+    "name": "CursorBench",
     "shortName": "CursorBench",
     "url": "https://cursor.com/cursorbench",
     "access": "html",
@@ -225,7 +225,7 @@
     },
     "weight": 1,
     "accent": "#64748b",
-    "note": "Private, vendor-run benchmark. Only version 4.0 is used; results measure model + Cursor harness + reasoning effort. The best reported effort is selected, with its matching cost. Small score differences may not be statistically meaningful.",
+    "note": "Private, vendor-run benchmark. Tracks the currently published CursorBench version on Cursor's leaderboard; results measure model + Cursor harness + reasoning effort. The best reported effort is selected, with its matching cost. Small score differences may not be statistically meaningful.",
     "costMethodology": {
       "statistic": "mean",
       "url": "https://cursor.com/cursorbench",

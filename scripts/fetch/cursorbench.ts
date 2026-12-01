@@ -1,13 +1,13 @@
 import type { SourceSnapshot } from "../types.js";
 import { fetchText, nowISO } from "../util.js";
-import { CURSORBENCH_RELEASE, CURSORBENCH_URL, parseCursorBench } from "../parse/cursorbench.js";
+import { CURSORBENCH_URL, parseCursorBench } from "../parse/cursorbench.js";
 
 export async function fetchCursorBench(): Promise<SourceSnapshot> {
   const html = await fetchText(CURSORBENCH_URL, { cache: "no-cache" });
   const fetchedAt = nowISO();
-  const { entries, warnings } = parseCursorBench(html, fetchedAt);
+  const { benchmarkRelease, entries, warnings } = parseCursorBench(html, fetchedAt);
   return {
-    sourceId: "cursorbench", fetchedAt, benchmarkRelease: CURSORBENCH_RELEASE,
+    sourceId: "cursorbench", fetchedAt, benchmarkRelease,
     url: CURSORBENCH_URL, entries, warnings,
     // Changelog dates refer to task/pricing changes, not all current result dates.
     costStatus: {

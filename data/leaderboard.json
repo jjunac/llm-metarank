@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T09:34:19.906Z",
+  "generatedAt": "2026-12-01T10:10:54.830Z",
   "methodologyVersion": "1.4",
   "sourceCount": 13,
-  "trackedModelCount": 79,
+  "trackedModelCount": 78,
   "rankedModelCount": 52,
   "sources": [
     {
@@ -398,7 +398,7 @@
     },
     {
       "id": "cursorbench",
-      "name": "CursorBench 4.0",
+      "name": "CursorBench",
       "shortName": "CursorBench",
       "url": "https://cursor.com/cursorbench",
       "access": "html",
@@ -411,26 +411,24 @@
       },
       "weight": 1,
       "accent": "#64748b",
-      "note": "Private, vendor-run benchmark. Only version 4.0 is used; results measure model + Cursor harness + reasoning effort. The best reported effort is selected, with its matching cost. Small score differences may not be statistically meaningful.",
+      "note": "Private, vendor-run benchmark. Tracks the currently published CursorBench version on Cursor's leaderboard; results measure model + Cursor harness + reasoning effort. The best reported effort is selected, with its matching cost. Small score differences may not be statistically meaningful.",
       "costMethodology": {
         "statistic": "mean",
         "url": "https://cursor.com/cursorbench",
         "note": "Published average cost per task, estimated by Cursor from observed input, cache-read, cache-write and output token usage at published prices. Paired with the exact score and effort; not an invoice or all-in operating cost."
       },
-      "dataDate": "2026-11-17",
-      "benchmarkRelease": "2026-09-10",
-      "fetchedAt": "2026-11-17T21:00:17.321Z",
-      "entryCount": 91,
-      "mappedCount": 21,
-      "warnings": [
-        "Refresh failed 2026-12-01T09:34:18.398Z: CursorBench: expected version 4.0, found \"CursorBench 4.1\""
-      ],
-      "status": "stale",
+      "dataDate": "2026-12-01",
+      "benchmarkRelease": "2026-11-18",
+      "fetchedAt": "2026-12-01T10:10:50.583Z",
+      "entryCount": 53,
+      "mappedCount": 12,
+      "warnings": [],
+      "status": "current",
       "costCoverage": {
-        "status": "stale",
-        "reportedEntries": 91,
-        "mappedModels": 21,
-        "usableModels": 0,
+        "status": "available",
+        "reportedEntries": 53,
+        "mappedModels": 12,
+        "usableModels": 12,
         "runTotalEntries": 0,
         "statistics": [
           "mean"
@@ -701,7 +699,7 @@
         },
         "agentic": {
           "score": 64.69291420271811,
-          "rank": 18,
+          "rank": 19,
           "sources": 3,
           "sourceIds": [
             "terminal-bench-4",
@@ -895,14 +893,14 @@
       "vendor": "Anthropic",
       "releaseDate": "2026-09-01",
       "openWeights": false,
-      "overall": 86.95184528667664,
-      "rank": 5,
+      "overall": 88.94120375768304,
+      "rank": 4,
       "coverage": {
-        "used": 10,
+        "used": 9,
         "total": 13,
         "general": 3,
-        "coding": 6,
-        "agentic": 4,
+        "coding": 5,
+        "agentic": 3,
         "reasoning": 3
       },
       "categories": {
@@ -917,27 +915,25 @@
           ]
         },
         "coding": {
-          "score": 86.96842973042936,
-          "rank": 6,
-          "sources": 6,
+          "score": 90.55259186699142,
+          "rank": 4,
+          "sources": 5,
           "sourceIds": [
             "livebench",
             "swebench-pro-v2",
             "terminal-bench-4",
             "gso",
-            "code-arena-webdev",
-            "cursorbench"
+            "code-arena-webdev"
           ]
         },
         "agentic": {
-          "score": 84.37064884433306,
-          "rank": 6,
-          "sources": 4,
+          "score": 89.47832544323774,
+          "rank": 4,
+          "sources": 3,
           "sourceIds": [
             "livebench",
             "terminal-bench-4",
-            "mcp-atlas",
-            "cursorbench"
+            "mcp-atlas"
           ]
         },
         "reasoning": {
@@ -978,40 +974,6 @@
             "unit": "task",
             "method": "reported",
             "complete": true
-          }
-        },
-        {
-          "sourceId": "cursorbench",
-          "rawName": "Fable 5.1 Max",
-          "modelId": "claude-fable-5-1",
-          "score": 51.8,
-          "metrics": {},
-          "percentile": 69.04761904761905,
-          "metricPercentiles": {
-            "overall": 69.04761904761905
-          },
-          "variant": "Max",
-          "harness": "Cursor · CursorBench 4.0",
-          "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
-          "rankInSource": 7,
-          "runId": "cursorbench-4.0:Fable 5.1 Max",
-          "cost": {
-            "usd": 17.28,
-            "upperBound": false,
-            "statistic": "mean",
-            "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
-            "currency": "USD",
-            "unit": "task",
-            "method": "usage-estimate",
-            "complete": true,
-            "methodologyUrl": "https://cursor.com/cursorbench",
-            "notes": [
-              "Cursor applies published input, cache-read, cache-write and output token prices to observed task usage. This is a source-reported usage estimate, not an invoice or an all-in operating cost.",
-              "The published score and cost are rounded and belong to this exact reasoning-effort configuration."
-            ]
           }
         },
         {
@@ -1313,6 +1275,7 @@
       "missingSourceIds": [
         "artificial-analysis",
         "arc-agi-3",
+        "cursorbench",
         "tau3-banking"
       ],
       "status": "ranked"
@@ -1323,8 +1286,8 @@
       "vendor": "Anthropic",
       "releaseDate": "2026-11-09",
       "openWeights": false,
-      "overall": 94.06676312698198,
-      "rank": 1,
+      "overall": 90.92050462358063,
+      "rank": 2,
       "coverage": {
         "used": 7,
         "total": 13,
@@ -1345,8 +1308,8 @@
           ]
         },
         "coding": {
-          "score": 84.66500758939603,
-          "rank": 7,
+          "score": 77.32373774812619,
+          "rank": 11,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -1355,8 +1318,8 @@
           ]
         },
         "agentic": {
-          "score": 92.18045112781954,
-          "rank": 2,
+          "score": 84.8391812865497,
+          "rank": 6,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -1445,25 +1408,25 @@
           "sourceId": "cursorbench",
           "rawName": "Fable 5.2 Max",
           "modelId": "claude-fable-5-2",
-          "score": 60,
+          "score": 61.3,
           "metrics": {},
-          "percentile": 92.85714285714286,
+          "percentile": 70.83333333333334,
           "metricPercentiles": {
-            "overall": 92.85714285714286
+            "overall": 70.83333333333334
           },
           "variant": "Max",
-          "harness": "Cursor · CursorBench 4.0",
+          "harness": "Cursor · CursorBench 4.1",
           "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
-          "rankInSource": 2,
-          "runId": "cursorbench-4.0:Fable 5.2 Max",
+          "sourceSize": 12,
+          "rankInSource": 4,
+          "runId": "cursorbench-4.1:Fable 5.2 Max",
           "cost": {
-            "usd": 32.79,
+            "usd": 48.11,
             "upperBound": false,
             "statistic": "mean",
             "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
+            "fetchedAt": "2026-12-01T10:10:50.583Z",
+            "scope": "CursorBench 4.1 · average model token cost per task",
             "currency": "USD",
             "unit": "task",
             "method": "usage-estimate",
@@ -1839,8 +1802,8 @@
       "vendor": "Anthropic",
       "releaseDate": "2026-10-07",
       "openWeights": false,
-      "overall": 42.24053451490441,
-      "rank": 32,
+      "overall": 39.20482022919013,
+      "rank": 35,
       "coverage": {
         "used": 10,
         "total": 13,
@@ -1862,8 +1825,8 @@
           ]
         },
         "coding": {
-          "score": 47.412545448127354,
-          "rank": 31,
+          "score": 41.341116876698784,
+          "rank": 38,
           "sources": 5,
           "sourceIds": [
             "livebench",
@@ -1874,8 +1837,8 @@
           ]
         },
         "agentic": {
-          "score": 60.25375939849624,
-          "rank": 21,
+          "score": 52.66447368421053,
+          "rank": 24,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -1968,23 +1931,23 @@
           "modelId": "claude-haiku-5-5",
           "score": 48.4,
           "metrics": {},
-          "percentile": 59.523809523809526,
+          "percentile": 29.166666666666668,
           "metricPercentiles": {
-            "overall": 59.523809523809526
+            "overall": 29.166666666666668
           },
           "variant": "Max",
-          "harness": "Cursor · CursorBench 4.0",
+          "harness": "Cursor · CursorBench 4.1",
           "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
+          "sourceSize": 12,
           "rankInSource": 9,
-          "runId": "cursorbench-4.0:Haiku 5.5 Max",
+          "runId": "cursorbench-4.1:Haiku 5.5 Max",
           "cost": {
-            "usd": 1.12,
+            "usd": 1.14,
             "upperBound": false,
             "statistic": "mean",
             "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
+            "fetchedAt": "2026-12-01T10:10:50.583Z",
+            "scope": "CursorBench 4.1 · average model token cost per task",
             "currency": "USD",
             "unit": "task",
             "method": "usage-estimate",
@@ -2294,7 +2257,7 @@
         },
         "coding": {
           "score": 23.569542253521128,
-          "rank": 52,
+          "rank": 53,
           "sources": 2,
           "sourceIds": [
             "gso",
@@ -2303,7 +2266,7 @@
         },
         "agentic": {
           "score": 9.80392156862745,
-          "rank": 49,
+          "rank": 48,
           "sources": 2,
           "sourceIds": [
             "mcp-atlas",
@@ -2479,7 +2442,7 @@
         },
         "coding": {
           "score": 44.828345070422536,
-          "rank": 35,
+          "rank": 36,
           "sources": 2,
           "sourceIds": [
             "gso",
@@ -2706,7 +2669,7 @@
         },
         "coding": {
           "score": 50.06602112676056,
-          "rank": 30,
+          "rank": 28,
           "sources": 2,
           "sourceIds": [
             "gso",
@@ -2932,7 +2895,7 @@
         },
         "coding": {
           "score": 50.46738765928907,
-          "rank": 29,
+          "rank": 27,
           "sources": 3,
           "sourceIds": [
             "terminal-bench-4",
@@ -3155,14 +3118,14 @@
       "name": "Claude Opus 5",
       "vendor": "Anthropic",
       "openWeights": false,
-      "overall": 78.18645987188286,
-      "rank": 10,
+      "overall": 81.70976735586822,
+      "rank": 9,
       "coverage": {
-        "used": 9,
+        "used": 8,
         "total": 13,
         "general": 1,
-        "coding": 4,
-        "agentic": 5,
+        "coding": 3,
+        "agentic": 4,
         "reasoning": 2
       },
       "categories": {
@@ -3175,25 +3138,23 @@
           ]
         },
         "coding": {
-          "score": 77.58774871450927,
-          "rank": 12,
-          "sources": 4,
+          "score": 86.78366495267903,
+          "rank": 6,
+          "sources": 3,
           "sourceIds": [
             "swebench-pro-v2",
             "terminal-bench-4",
-            "code-arena-webdev",
-            "cursorbench"
+            "code-arena-webdev"
           ]
         },
         "agentic": {
-          "score": 75.73793962029256,
-          "rank": 13,
-          "sources": 5,
+          "score": 82.1724245253657,
+          "rank": 10,
+          "sources": 4,
           "sourceIds": [
             "terminal-bench-4",
             "arc-agi-3",
             "mcp-atlas",
-            "cursorbench",
             "tau3-banking"
           ]
         },
@@ -3252,40 +3213,6 @@
             "unit": "task",
             "method": "reported",
             "complete": true
-          }
-        },
-        {
-          "sourceId": "cursorbench",
-          "rawName": "Opus 5 Max",
-          "modelId": "claude-opus-5",
-          "score": 46.6,
-          "metrics": {},
-          "percentile": 50,
-          "metricPercentiles": {
-            "overall": 50
-          },
-          "variant": "Max",
-          "harness": "Cursor · CursorBench 4.0",
-          "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
-          "rankInSource": 11,
-          "runId": "cursorbench-4.0:Opus 5 Max",
-          "cost": {
-            "usd": 11.95,
-            "upperBound": false,
-            "statistic": "mean",
-            "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
-            "currency": "USD",
-            "unit": "task",
-            "method": "usage-estimate",
-            "complete": true,
-            "methodologyUrl": "https://cursor.com/cursorbench",
-            "notes": [
-              "Cursor applies published input, cache-read, cache-write and output token prices to observed task usage. This is a source-reported usage estimate, not an invoice or an all-in operating cost.",
-              "The published score and cost are rounded and belong to this exact reasoning-effort configuration."
-            ]
           }
         },
         {
@@ -3425,7 +3352,8 @@
         "artificial-analysis",
         "livebench",
         "hle",
-        "gso"
+        "gso",
+        "cursorbench"
       ],
       "status": "ranked"
     },
@@ -3435,8 +3363,8 @@
       "vendor": "Anthropic",
       "releaseDate": "2026-09-22",
       "openWeights": false,
-      "overall": 89.5461527283311,
-      "rank": 4,
+      "overall": 86.64436701404539,
+      "rank": 6,
       "coverage": {
         "used": 8,
         "total": 13,
@@ -3457,8 +3385,8 @@
           ]
         },
         "coding": {
-          "score": 91.32646757739418,
-          "rank": 4,
+          "score": 85.52289614882275,
+          "rank": 7,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -3468,8 +3396,8 @@
           ]
         },
         "agentic": {
-          "score": 88.54079643553328,
-          "rank": 5,
+          "score": 82.73722500696185,
+          "rank": 9,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -3539,25 +3467,25 @@
           "sourceId": "cursorbench",
           "rawName": "Opus 5.5 Max",
           "modelId": "claude-opus-5-5",
-          "score": 57.8,
+          "score": 58.1,
           "metrics": {},
-          "percentile": 85.71428571428571,
+          "percentile": 62.5,
           "metricPercentiles": {
-            "overall": 85.71428571428571
+            "overall": 62.5
           },
           "variant": "Max",
-          "harness": "Cursor · CursorBench 4.0",
+          "harness": "Cursor · CursorBench 4.1",
           "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
-          "rankInSource": 3,
-          "runId": "cursorbench-4.0:Opus 5.5 Max",
+          "sourceSize": 12,
+          "rankInSource": 5,
+          "runId": "cursorbench-4.1:Opus 5.5 Max",
           "cost": {
-            "usd": 13.43,
+            "usd": 11.88,
             "upperBound": false,
             "statistic": "mean",
             "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
+            "fetchedAt": "2026-12-01T10:10:50.583Z",
+            "scope": "CursorBench 4.1 · average model token cost per task",
             "currency": "USD",
             "unit": "task",
             "method": "usage-estimate",
@@ -3995,14 +3923,14 @@
       "name": "Claude Sonnet 5",
       "vendor": "Anthropic",
       "openWeights": false,
-      "overall": 32.14517080840018,
-      "rank": 42,
+      "overall": 36.31222308599069,
+      "rank": 37,
       "coverage": {
-        "used": 7,
+        "used": 6,
         "total": 13,
         "general": 1,
-        "coding": 5,
-        "agentic": 2,
+        "coding": 4,
+        "agentic": 1,
         "reasoning": 1
       },
       "categories": {
@@ -4015,24 +3943,22 @@
           ]
         },
         "coding": {
-          "score": 33.915576794097916,
-          "rank": 45,
-          "sources": 5,
+          "score": 40.60875670690811,
+          "rank": 39,
+          "sources": 4,
           "sourceIds": [
             "swebench-pro-v2",
             "terminal-bench-4",
             "gso",
-            "code-arena-webdev",
-            "cursorbench"
+            "code-arena-webdev"
           ]
         },
         "agentic": {
-          "score": 14.285714285714285,
-          "rank": 47,
-          "sources": 2,
+          "score": null,
+          "rank": null,
+          "sources": 1,
           "sourceIds": [
-            "terminal-bench-4",
-            "cursorbench"
+            "terminal-bench-4"
           ]
         },
         "reasoning": {
@@ -4071,40 +3997,6 @@
             "unit": "task",
             "method": "reported",
             "complete": true
-          }
-        },
-        {
-          "sourceId": "cursorbench",
-          "rawName": "Sonnet 5 Max",
-          "modelId": "claude-sonnet-5",
-          "score": 34.1,
-          "metrics": {},
-          "percentile": 7.142857142857142,
-          "metricPercentiles": {
-            "overall": 7.142857142857142
-          },
-          "variant": "Max",
-          "harness": "Cursor · CursorBench 4.0",
-          "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
-          "rankInSource": 20,
-          "runId": "cursorbench-4.0:Sonnet 5 Max",
-          "cost": {
-            "usd": 7.17,
-            "upperBound": false,
-            "statistic": "mean",
-            "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
-            "currency": "USD",
-            "unit": "task",
-            "method": "usage-estimate",
-            "complete": true,
-            "methodologyUrl": "https://cursor.com/cursorbench",
-            "notes": [
-              "Cursor applies published input, cache-read, cache-write and output token prices to observed task usage. This is a source-reported usage estimate, not an invoice or an all-in operating cost.",
-              "The published score and cost are rounded and belong to this exact reasoning-effort configuration."
-            ]
           }
         },
         {
@@ -4228,6 +4120,7 @@
         "hle",
         "arc-agi-3",
         "mcp-atlas",
+        "cursorbench",
         "tau3-banking"
       ],
       "status": "ranked"
@@ -4238,8 +4131,8 @@
       "vendor": "Anthropic",
       "releaseDate": "2026-09-28",
       "openWeights": false,
-      "overall": 71.21822480557879,
-      "rank": 15,
+      "overall": 67.94441528176927,
+      "rank": 17,
       "coverage": {
         "used": 10,
         "total": 13,
@@ -4261,8 +4154,8 @@
           ]
         },
         "coding": {
-          "score": 69.55893254262416,
-          "rank": 16,
+          "score": 63.01131349500512,
+          "rank": 21,
           "sources": 5,
           "sourceIds": [
             "livebench",
@@ -4273,8 +4166,8 @@
           ]
         },
         "agentic": {
-          "score": 81.25,
-          "rank": 10,
+          "score": 73.06547619047619,
+          "rank": 16,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -4365,25 +4258,25 @@
           "sourceId": "cursorbench",
           "rawName": "Sonnet 5.5 Max",
           "modelId": "claude-sonnet-5-5",
-          "score": 55.5,
+          "score": 54.4,
           "metrics": {},
-          "percentile": 78.57142857142857,
+          "percentile": 45.83333333333333,
           "metricPercentiles": {
-            "overall": 78.57142857142857
+            "overall": 45.83333333333333
           },
           "variant": "Max",
-          "harness": "Cursor · CursorBench 4.0",
+          "harness": "Cursor · CursorBench 4.1",
           "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
-          "rankInSource": 5,
-          "runId": "cursorbench-4.0:Sonnet 5.5 Max",
+          "sourceSize": 12,
+          "rankInSource": 7,
+          "runId": "cursorbench-4.1:Sonnet 5.5 Max",
           "cost": {
-            "usd": 7.05,
+            "usd": 8.63,
             "upperBound": false,
             "statistic": "mean",
             "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
+            "fetchedAt": "2026-12-01T10:10:50.583Z",
+            "scope": "CursorBench 4.1 · average model token cost per task",
             "currency": "USD",
             "unit": "task",
             "method": "usage-estimate",
@@ -4667,114 +4560,19 @@
       "status": "ranked"
     },
     {
-      "id": "composer-2-5",
-      "name": "Composer 2.5",
-      "vendor": "Cursor",
-      "overall": 2.380952380952381,
-      "rank": null,
-      "coverage": {
-        "used": 1,
-        "total": 13,
-        "general": 0,
-        "coding": 1,
-        "agentic": 1,
-        "reasoning": 0
-      },
-      "categories": {
-        "general": {
-          "score": null,
-          "rank": null,
-          "sources": 0,
-          "sourceIds": []
-        },
-        "coding": {
-          "score": null,
-          "rank": null,
-          "sources": 1,
-          "sourceIds": [
-            "cursorbench"
-          ]
-        },
-        "agentic": {
-          "score": null,
-          "rank": null,
-          "sources": 1,
-          "sourceIds": [
-            "cursorbench"
-          ]
-        },
-        "reasoning": {
-          "score": null,
-          "rank": null,
-          "sources": 0,
-          "sourceIds": []
-        }
-      },
-      "sources": [
-        {
-          "sourceId": "cursorbench",
-          "rawName": "Composer 2.5",
-          "modelId": "composer-2-5",
-          "score": 27.7,
-          "metrics": {},
-          "percentile": 2.380952380952381,
-          "metricPercentiles": {
-            "overall": 2.380952380952381
-          },
-          "harness": "Cursor · CursorBench 4.0",
-          "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
-          "rankInSource": 21,
-          "runId": "cursorbench-4.0:Composer 2.5",
-          "cost": {
-            "usd": 0.68,
-            "upperBound": false,
-            "statistic": "mean",
-            "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
-            "currency": "USD",
-            "unit": "task",
-            "method": "usage-estimate",
-            "complete": true,
-            "methodologyUrl": "https://cursor.com/cursorbench",
-            "notes": [
-              "Cursor applies published input, cache-read, cache-write and output token prices to observed task usage. This is a source-reported usage estimate, not an invoice or an all-in operating cost.",
-              "The published score and cost are rounded and belong to this exact reasoning-effort configuration."
-            ]
-          }
-        }
-      ],
-      "missingSourceIds": [
-        "artificial-analysis",
-        "livebench",
-        "lmarena-text",
-        "swebench-pro-v2",
-        "terminal-bench-4",
-        "hle",
-        "gso",
-        "arc-agi-3",
-        "code-arena-webdev",
-        "mcp-atlas",
-        "tau3-banking",
-        "frontiermath"
-      ],
-      "status": "limited"
-    },
-    {
       "id": "deepseek-v4-1-flash",
       "name": "DeepSeek V4.1 Flash",
       "vendor": "DeepSeek",
       "releaseDate": "2026-10-17",
       "openWeights": true,
-      "overall": 53.751790305850946,
+      "overall": 53.6074882407004,
       "rank": 22,
       "coverage": {
-        "used": 8,
+        "used": 7,
         "total": 13,
         "general": 3,
-        "coding": 4,
-        "agentic": 4,
+        "coding": 3,
+        "agentic": 3,
         "reasoning": 4
       },
       "categories": {
@@ -4789,25 +4587,23 @@
           ]
         },
         "coding": {
-          "score": 65.26726146351795,
-          "rank": 21,
-          "sources": 4,
+          "score": 68.76904703072235,
+          "rank": 18,
+          "sources": 3,
           "sourceIds": [
             "livebench",
             "terminal-bench-4",
-            "code-arena-webdev",
-            "cursorbench"
+            "code-arena-webdev"
           ]
         },
         "agentic": {
-          "score": 56.93609022556391,
-          "rank": 23,
-          "sources": 4,
+          "score": 57.66081871345029,
+          "rank": 21,
+          "sources": 3,
           "sourceIds": [
             "livebench",
             "terminal-bench-4",
-            "arc-agi-3",
-            "cursorbench"
+            "arc-agi-3"
           ]
         },
         "reasoning": {
@@ -4885,40 +4681,6 @@
             "unit": "task",
             "method": "reported",
             "complete": true
-          }
-        },
-        {
-          "sourceId": "cursorbench",
-          "rawName": "DeepSeek V4.1 Flash 1017 Max",
-          "modelId": "deepseek-v4-1-flash",
-          "score": 47.7,
-          "metrics": {},
-          "percentile": 54.761904761904766,
-          "metricPercentiles": {
-            "overall": 54.761904761904766
-          },
-          "variant": "Max",
-          "harness": "Cursor · CursorBench 4.0",
-          "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
-          "rankInSource": 10,
-          "runId": "cursorbench-4.0:DeepSeek V4.1 Flash 1017 Max",
-          "cost": {
-            "usd": 0.98,
-            "upperBound": false,
-            "statistic": "mean",
-            "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
-            "currency": "USD",
-            "unit": "task",
-            "method": "usage-estimate",
-            "complete": true,
-            "methodologyUrl": "https://cursor.com/cursorbench",
-            "notes": [
-              "Cursor applies published input, cache-read, cache-write and output token prices to observed task usage. This is a source-reported usage estimate, not an invoice or an all-in operating cost.",
-              "The published score and cost are rounded and belong to this exact reasoning-effort configuration."
-            ]
           }
         },
         {
@@ -5157,6 +4919,7 @@
         "hle",
         "gso",
         "mcp-atlas",
+        "cursorbench",
         "tau3-banking"
       ],
       "status": "ranked"
@@ -5187,7 +4950,7 @@
         },
         "coding": {
           "score": 27.32226693494299,
-          "rank": 49,
+          "rank": 50,
           "sources": 2,
           "sourceIds": [
             "terminal-bench-4",
@@ -5516,7 +5279,7 @@
       "releaseDate": "2026-03-05",
       "openWeights": false,
       "overall": 33.681587251330875,
-      "rank": 41,
+      "rank": 42,
       "coverage": {
         "used": 9,
         "total": 13,
@@ -6123,7 +5886,7 @@
         },
         "coding": {
           "score": 35.43887594573288,
-          "rank": 43,
+          "rank": 44,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -6134,7 +5897,7 @@
         },
         "agentic": {
           "score": 40.221386800334166,
-          "rank": 32,
+          "rank": 33,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -6628,7 +6391,7 @@
       "vendor": "Google",
       "openWeights": false,
       "overall": 33.96603950301133,
-      "rank": 40,
+      "rank": 41,
       "coverage": {
         "used": 5,
         "total": 13,
@@ -6772,8 +6535,8 @@
       "vendor": "Google",
       "releaseDate": "2026-09-30",
       "openWeights": false,
-      "overall": 82.50489864977963,
-      "rank": 9,
+      "overall": 80.32235896723995,
+      "rank": 10,
       "coverage": {
         "used": 9,
         "total": 13,
@@ -6793,8 +6556,8 @@
           ]
         },
         "coding": {
-          "score": 80.29363314389259,
-          "rank": 11,
+          "score": 76.36506171532116,
+          "rank": 13,
           "sources": 5,
           "sourceIds": [
             "livebench",
@@ -6805,8 +6568,8 @@
           ]
         },
         "agentic": {
-          "score": 81.57699805068225,
-          "rank": 9,
+          "score": 77.64842662211083,
+          "rank": 12,
           "sources": 5,
           "sourceIds": [
             "livebench",
@@ -6879,25 +6642,25 @@
           "sourceId": "cursorbench",
           "rawName": "Gemini 4 Argon High",
           "modelId": "gemini-4-argon",
-          "score": 52.9,
+          "score": 56.5,
           "metrics": {},
-          "percentile": 73.80952380952381,
+          "percentile": 54.166666666666664,
           "metricPercentiles": {
-            "overall": 73.80952380952381
+            "overall": 54.166666666666664
           },
           "variant": "High",
-          "harness": "Cursor · CursorBench 4.0",
+          "harness": "Cursor · CursorBench 4.1",
           "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
+          "sourceSize": 12,
           "rankInSource": 6,
-          "runId": "cursorbench-4.0:Gemini 4 Argon High",
+          "runId": "cursorbench-4.1:Gemini 4 Argon High",
           "cost": {
-            "usd": 4.57,
+            "usd": 9.14,
             "upperBound": false,
             "statistic": "mean",
             "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
+            "fetchedAt": "2026-12-01T10:10:50.583Z",
+            "scope": "CursorBench 4.1 · average model token cost per task",
             "currency": "USD",
             "unit": "task",
             "method": "usage-estimate",
@@ -7186,7 +6949,7 @@
       "vendor": "Google",
       "releaseDate": "2026-10-28",
       "openWeights": false,
-      "overall": 91.3208229942346,
+      "overall": 89.87524476294209,
       "rank": 3,
       "coverage": {
         "used": 7,
@@ -7208,8 +6971,8 @@
           ]
         },
         "coding": {
-          "score": 96.24736724440208,
-          "rank": 1,
+          "score": 92.87435137138623,
+          "rank": 3,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -7218,8 +6981,8 @@
           ]
         },
         "agentic": {
-          "score": 91.60401002506266,
-          "rank": 3,
+          "score": 88.23099415204678,
+          "rank": 5,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -7308,25 +7071,25 @@
           "sourceId": "cursorbench",
           "rawName": "Gemini 4 Carbon High",
           "modelId": "gemini-4-carbon",
-          "score": 60.4,
+          "score": 61.5,
           "metrics": {},
-          "percentile": 97.61904761904762,
+          "percentile": 87.5,
           "metricPercentiles": {
-            "overall": 97.61904761904762
+            "overall": 87.5
           },
           "variant": "High",
-          "harness": "Cursor · CursorBench 4.0",
+          "harness": "Cursor · CursorBench 4.1",
           "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
-          "rankInSource": 1,
-          "runId": "cursorbench-4.0:Gemini 4 Carbon High",
+          "sourceSize": 12,
+          "rankInSource": 2,
+          "runId": "cursorbench-4.1:Gemini 4 Carbon High",
           "cost": {
-            "usd": 9.22,
+            "usd": 8.52,
             "upperBound": false,
             "statistic": "mean",
             "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
+            "fetchedAt": "2026-12-01T10:10:50.583Z",
+            "scope": "CursorBench 4.1 · average model token cost per task",
             "currency": "USD",
             "unit": "task",
             "method": "usage-estimate",
@@ -7552,8 +7315,8 @@
       "vendor": "Google",
       "releaseDate": "2026-11-12",
       "openWeights": false,
-      "overall": 77.65109753739581,
-      "rank": 11,
+      "overall": 76.55982769612596,
+      "rank": 12,
       "coverage": {
         "used": 6,
         "total": 13,
@@ -7574,7 +7337,7 @@
           ]
         },
         "coding": {
-          "score": 74.89586642662995,
+          "score": 72.71332674409027,
           "rank": 14,
           "sources": 3,
           "sourceIds": [
@@ -7584,8 +7347,8 @@
           ]
         },
         "agentic": {
-          "score": 79.04135338345864,
-          "rank": 12,
+          "score": 75.76754385964912,
+          "rank": 13,
           "sources": 2,
           "sourceIds": [
             "livebench",
@@ -7653,25 +7416,25 @@
           "sourceId": "cursorbench",
           "rawName": "Gemini 4 Hydrogen Extra High",
           "modelId": "gemini-4-hydrogen",
-          "score": 57.8,
+          "score": 61.4,
           "metrics": {},
-          "percentile": 85.71428571428571,
+          "percentile": 79.16666666666666,
           "metricPercentiles": {
-            "overall": 85.71428571428571
+            "overall": 79.16666666666666
           },
           "variant": "Extra High",
-          "harness": "Cursor · CursorBench 4.0",
+          "harness": "Cursor · CursorBench 4.1",
           "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
-          "rankInSource": 4,
-          "runId": "cursorbench-4.0:Gemini 4 Hydrogen Extra High",
+          "sourceSize": 12,
+          "rankInSource": 3,
+          "runId": "cursorbench-4.1:Gemini 4 Hydrogen Extra High",
           "cost": {
-            "usd": 5.86,
+            "usd": 8.09,
             "upperBound": false,
             "statistic": "mean",
             "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
+            "fetchedAt": "2026-12-01T10:10:50.583Z",
+            "scope": "CursorBench 4.1 · average model token cost per task",
             "currency": "USD",
             "unit": "task",
             "method": "usage-estimate",
@@ -7898,14 +7661,14 @@
       "vendor": "Google",
       "releaseDate": "2026-11-18",
       "openWeights": false,
-      "overall": 93.69315048847781,
-      "rank": 2,
+      "overall": 94.04984762928707,
+      "rank": 1,
       "coverage": {
-        "used": 5,
+        "used": 6,
         "total": 13,
         "general": 3,
-        "coding": 2,
-        "agentic": 1,
+        "coding": 3,
+        "agentic": 2,
         "reasoning": 3
       },
       "categories": {
@@ -7920,20 +7683,22 @@
           ]
         },
         "coding": {
-          "score": 92.88361749444033,
-          "rank": 3,
-          "sources": 2,
+          "score": 93.86685610740467,
+          "rank": 2,
+          "sources": 3,
           "sourceIds": [
             "livebench",
-            "code-arena-webdev"
+            "code-arena-webdev",
+            "cursorbench"
           ]
         },
         "agentic": {
-          "score": null,
-          "rank": null,
-          "sources": 1,
+          "score": 95.94298245614036,
+          "rank": 1,
+          "sources": 2,
           "sourceIds": [
-            "livebench"
+            "livebench",
+            "cursorbench"
           ]
         },
         "reasoning": {
@@ -7991,6 +7756,40 @@
             "unit": "task",
             "method": "reported",
             "complete": true
+          }
+        },
+        {
+          "sourceId": "cursorbench",
+          "rawName": "Gemini 4 Neon Extra High",
+          "modelId": "gemini-4-neon",
+          "score": 65.4,
+          "metrics": {},
+          "percentile": 95.83333333333334,
+          "metricPercentiles": {
+            "overall": 95.83333333333334
+          },
+          "variant": "Extra High",
+          "harness": "Cursor · CursorBench 4.1",
+          "url": "https://cursor.com/cursorbench",
+          "sourceSize": 12,
+          "rankInSource": 1,
+          "runId": "cursorbench-4.1:Gemini 4 Neon Extra High",
+          "cost": {
+            "usd": 10.67,
+            "upperBound": false,
+            "statistic": "mean",
+            "sourceUrl": "https://cursor.com/cursorbench",
+            "fetchedAt": "2026-12-01T10:10:50.583Z",
+            "scope": "CursorBench 4.1 · average model token cost per task",
+            "currency": "USD",
+            "unit": "task",
+            "method": "usage-estimate",
+            "complete": true,
+            "methodologyUrl": "https://cursor.com/cursorbench",
+            "notes": [
+              "Cursor applies published input, cache-read, cache-write and output token prices to observed task usage. This is a source-reported usage estimate, not an invoice or an all-in operating cost.",
+              "The published score and cost are rounded and belong to this exact reasoning-effort configuration."
+            ]
           }
         },
         {
@@ -8198,7 +7997,6 @@
         "gso",
         "arc-agi-3",
         "mcp-atlas",
-        "cursorbench",
         "tau3-banking"
       ],
       "status": "ranked"
@@ -8469,7 +8267,7 @@
       "vendor": "Z.ai",
       "openWeights": true,
       "overall": 38.87896152912723,
-      "rank": 35,
+      "rank": 36,
       "coverage": {
         "used": 5,
         "total": 13,
@@ -8497,7 +8295,7 @@
         },
         "agentic": {
           "score": 37.09150326797386,
-          "rank": 35,
+          "rank": 36,
           "sources": 2,
           "sourceIds": [
             "mcp-atlas",
@@ -8642,14 +8440,14 @@
       "vendor": "Z.ai",
       "releaseDate": "2026-08-18",
       "openWeights": true,
-      "overall": 51.773264580224875,
+      "overall": 53.387132309372646,
       "rank": 24,
       "coverage": {
-        "used": 8,
+        "used": 7,
         "total": 13,
         "general": 2,
-        "coding": 4,
-        "agentic": 3,
+        "coding": 3,
+        "agentic": 2,
         "reasoning": 2
       },
       "categories": {
@@ -8663,24 +8461,22 @@
           ]
         },
         "coding": {
-          "score": 52.70791415157612,
+          "score": 56.785155376704665,
           "rank": 24,
-          "sources": 4,
+          "sources": 3,
           "sourceIds": [
             "swebench-pro-v2",
             "terminal-bench-4",
-            "code-arena-webdev",
-            "cursorbench"
+            "code-arena-webdev"
           ]
         },
         "agentic": {
-          "score": 62.21340388007055,
-          "rank": 19,
-          "sources": 3,
+          "score": 73.08201058201058,
+          "rank": 15,
+          "sources": 2,
           "sourceIds": [
             "terminal-bench-4",
-            "mcp-atlas",
-            "cursorbench"
+            "mcp-atlas"
           ]
         },
         "reasoning": {
@@ -8737,40 +8533,6 @@
             "unit": "task",
             "method": "reported",
             "complete": true
-          }
-        },
-        {
-          "sourceId": "cursorbench",
-          "rawName": "GLM 5.3 Max",
-          "modelId": "glm-5-3",
-          "score": 42.6,
-          "metrics": {},
-          "percentile": 40.476190476190474,
-          "metricPercentiles": {
-            "overall": 40.476190476190474
-          },
-          "variant": "Max",
-          "harness": "Cursor · CursorBench 4.0",
-          "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
-          "rankInSource": 13,
-          "runId": "cursorbench-4.0:GLM 5.3 Max",
-          "cost": {
-            "usd": 5.05,
-            "upperBound": false,
-            "statistic": "mean",
-            "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
-            "currency": "USD",
-            "unit": "task",
-            "method": "usage-estimate",
-            "complete": true,
-            "methodologyUrl": "https://cursor.com/cursorbench",
-            "notes": [
-              "Cursor applies published input, cache-read, cache-write and output token prices to observed task usage. This is a source-reported usage estimate, not an invoice or an all-in operating cost.",
-              "The published score and cost are rounded and belong to this exact reasoning-effort configuration."
-            ]
           }
         },
         {
@@ -8891,6 +8653,7 @@
         "hle",
         "gso",
         "arc-agi-3",
+        "cursorbench",
         "tau3-banking"
       ],
       "status": "ranked"
@@ -8901,14 +8664,14 @@
       "vendor": "Z.ai",
       "releaseDate": "2026-08-26",
       "openWeights": true,
-      "overall": 36.96056923679237,
-      "rank": 36,
+      "overall": 41.01934975081751,
+      "rank": 33,
       "coverage": {
-        "used": 6,
+        "used": 5,
         "total": 13,
         "general": 2,
-        "coding": 4,
-        "agentic": 3,
+        "coding": 3,
+        "agentic": 2,
         "reasoning": 2
       },
       "categories": {
@@ -8922,24 +8685,22 @@
           ]
         },
         "coding": {
-          "score": 40.89846094108511,
-          "rank": 39,
-          "sources": 4,
-          "sourceIds": [
-            "livebench",
-            "terminal-bench-4",
-            "code-arena-webdev",
-            "cursorbench"
-          ]
-        },
-        "agentic": {
-          "score": 32.53968253968254,
-          "rank": 37,
+          "score": 48.9757256992246,
+          "rank": 30,
           "sources": 3,
           "sourceIds": [
             "livebench",
             "terminal-bench-4",
-            "cursorbench"
+            "code-arena-webdev"
+          ]
+        },
+        "agentic": {
+          "score": 40.47619047619048,
+          "rank": 32,
+          "sources": 2,
+          "sourceIds": [
+            "livebench",
+            "terminal-bench-4"
           ]
         },
         "reasoning": {
@@ -8978,40 +8739,6 @@
             "unit": "task",
             "method": "reported",
             "complete": true
-          }
-        },
-        {
-          "sourceId": "cursorbench",
-          "rawName": "GLM 5.3 Flash Max",
-          "modelId": "glm-5-3-flash",
-          "score": 36.8,
-          "metrics": {},
-          "percentile": 16.666666666666664,
-          "metricPercentiles": {
-            "overall": 16.666666666666664
-          },
-          "variant": "Max",
-          "harness": "Cursor · CursorBench 4.0",
-          "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
-          "rankInSource": 18,
-          "runId": "cursorbench-4.0:GLM 5.3 Flash Max",
-          "cost": {
-            "usd": 0.39,
-            "upperBound": false,
-            "statistic": "mean",
-            "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
-            "currency": "USD",
-            "unit": "task",
-            "method": "usage-estimate",
-            "complete": true,
-            "methodologyUrl": "https://cursor.com/cursorbench",
-            "notes": [
-              "Cursor applies published input, cache-read, cache-write and output token prices to observed task usage. This is a source-reported usage estimate, not an invoice or an all-in operating cost.",
-              "The published score and cost are rounded and belong to this exact reasoning-effort configuration."
-            ]
           }
         },
         {
@@ -9251,6 +8978,7 @@
         "gso",
         "arc-agi-3",
         "mcp-atlas",
+        "cursorbench",
         "tau3-banking"
       ],
       "status": "ranked"
@@ -9292,7 +9020,7 @@
         },
         "agentic": {
           "score": 19.71677559912854,
-          "rank": 44,
+          "rank": 45,
           "sources": 2,
           "sourceIds": [
             "mcp-atlas",
@@ -9792,7 +9520,7 @@
         },
         "coding": {
           "score": 37.47799295774648,
-          "rank": 42,
+          "rank": 43,
           "sources": 2,
           "sourceIds": [
             "gso",
@@ -9981,14 +9709,14 @@
       "name": "GPT-5.6 Luna",
       "vendor": "OpenAI",
       "openWeights": false,
-      "overall": 27.211984025364305,
+      "overall": 30.27342844948479,
       "rank": 44,
       "coverage": {
-        "used": 6,
+        "used": 5,
         "total": 13,
         "general": 1,
-        "coding": 3,
-        "agentic": 3,
+        "coding": 2,
+        "agentic": 2,
         "reasoning": 2
       },
       "categories": {
@@ -10001,23 +9729,21 @@
           ]
         },
         "coding": {
-          "score": 22.42901855577912,
-          "rank": 54,
-          "sources": 3,
+          "score": 27.69114688128773,
+          "rank": 49,
+          "sources": 2,
           "sourceIds": [
             "terminal-bench-4",
-            "code-arena-webdev",
-            "cursorbench"
+            "code-arena-webdev"
           ]
         },
         "agentic": {
-          "score": 18.015873015873016,
-          "rank": 45,
-          "sources": 3,
+          "score": 21.071428571428573,
+          "rank": 44,
+          "sources": 2,
           "sourceIds": [
             "terminal-bench-4",
-            "arc-agi-3",
-            "cursorbench"
+            "arc-agi-3"
           ]
         },
         "reasoning": {
@@ -10075,40 +9801,6 @@
             "unit": "task",
             "method": "reported",
             "complete": true
-          }
-        },
-        {
-          "sourceId": "cursorbench",
-          "rawName": "GPT-5.6 Luna Max",
-          "modelId": "gpt-5-6-luna",
-          "score": 35.9,
-          "metrics": {},
-          "percentile": 11.904761904761903,
-          "metricPercentiles": {
-            "overall": 11.904761904761903
-          },
-          "variant": "Max",
-          "harness": "Cursor · CursorBench 4.0",
-          "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
-          "rankInSource": 19,
-          "runId": "cursorbench-4.0:GPT-5.6 Luna Max",
-          "cost": {
-            "usd": 1.03,
-            "upperBound": false,
-            "statistic": "mean",
-            "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
-            "currency": "USD",
-            "unit": "task",
-            "method": "usage-estimate",
-            "complete": true,
-            "methodologyUrl": "https://cursor.com/cursorbench",
-            "notes": [
-              "Cursor applies published input, cache-read, cache-write and output token prices to observed task usage. This is a source-reported usage estimate, not an invoice or an all-in operating cost.",
-              "The published score and cost are rounded and belong to this exact reasoning-effort configuration."
-            ]
           }
         },
         {
@@ -10199,6 +9891,7 @@
         "hle",
         "gso",
         "mcp-atlas",
+        "cursorbench",
         "tau3-banking"
       ],
       "status": "ranked"
@@ -10209,7 +9902,7 @@
       "vendor": "OpenAI",
       "releaseDate": "2026-07-09",
       "openWeights": false,
-      "overall": 60.23615636680053,
+      "overall": 57.081394462038624,
       "rank": 20,
       "coverage": {
         "used": 10,
@@ -10229,8 +9922,8 @@
           ]
         },
         "coding": {
-          "score": 52.50181645428124,
-          "rank": 26,
+          "score": 46.19229264475744,
+          "rank": 34,
           "sources": 5,
           "sourceIds": [
             "swebench-pro-v2",
@@ -10241,8 +9934,8 @@
           ]
         },
         "agentic": {
-          "score": 57.099284158107686,
-          "rank": 22,
+          "score": 50.789760348583876,
+          "rank": 25,
           "sources": 5,
           "sourceIds": [
             "terminal-bench-4",
@@ -10313,25 +10006,25 @@
           "sourceId": "cursorbench",
           "rawName": "GPT-5.6 Sol Max",
           "modelId": "gpt-5-6-sol",
-          "score": 41.7,
+          "score": 40.9,
           "metrics": {},
-          "percentile": 35.714285714285715,
+          "percentile": 4.166666666666666,
           "metricPercentiles": {
-            "overall": 35.714285714285715
+            "overall": 4.166666666666666
           },
           "variant": "Max",
-          "harness": "Cursor · CursorBench 4.0",
+          "harness": "Cursor · CursorBench 4.1",
           "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
-          "rankInSource": 14,
-          "runId": "cursorbench-4.0:GPT-5.6 Sol Max",
+          "sourceSize": 12,
+          "rankInSource": 12,
+          "runId": "cursorbench-4.1:GPT-5.6 Sol Max",
           "cost": {
-            "usd": 8.23,
+            "usd": 7.6,
             "upperBound": false,
             "statistic": "mean",
             "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
+            "fetchedAt": "2026-12-01T10:10:50.583Z",
+            "scope": "CursorBench 4.1 · average model token cost per task",
             "currency": "USD",
             "unit": "task",
             "method": "usage-estimate",
@@ -10504,14 +10197,14 @@
       "name": "GPT-5.6 Terra",
       "vendor": "OpenAI",
       "openWeights": false,
-      "overall": 42.078906854203375,
-      "rank": 33,
+      "overall": 45.02895477215079,
+      "rank": 30,
       "coverage": {
-        "used": 8,
+        "used": 7,
         "total": 13,
         "general": 2,
-        "coding": 5,
-        "agentic": 4,
+        "coding": 4,
+        "agentic": 3,
         "reasoning": 3
       },
       "categories": {
@@ -10525,26 +10218,24 @@
           ]
         },
         "coding": {
-          "score": 43.73910127431254,
-          "rank": 36,
-          "sources": 5,
+          "score": 49.31673373574782,
+          "rank": 29,
+          "sources": 4,
           "sourceIds": [
             "livebench",
             "swebench-pro-v2",
             "terminal-bench-4",
-            "code-arena-webdev",
-            "cursorbench"
+            "code-arena-webdev"
           ]
         },
         "agentic": {
-          "score": 33.643483709273184,
-          "rank": 36,
-          "sources": 4,
+          "score": 37.71512113617377,
+          "rank": 35,
+          "sources": 3,
           "sourceIds": [
             "livebench",
             "terminal-bench-4",
-            "arc-agi-3",
-            "cursorbench"
+            "arc-agi-3"
           ]
         },
         "reasoning": {
@@ -10603,40 +10294,6 @@
             "unit": "task",
             "method": "reported",
             "complete": true
-          }
-        },
-        {
-          "sourceId": "cursorbench",
-          "rawName": "GPT-5.6 Terra Max",
-          "modelId": "gpt-5-6-terra",
-          "score": 41.3,
-          "metrics": {},
-          "percentile": 21.428571428571427,
-          "metricPercentiles": {
-            "overall": 21.428571428571427
-          },
-          "variant": "Max",
-          "harness": "Cursor · CursorBench 4.0",
-          "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
-          "rankInSource": 17,
-          "runId": "cursorbench-4.0:GPT-5.6 Terra Max",
-          "cost": {
-            "usd": 5.14,
-            "upperBound": false,
-            "statistic": "mean",
-            "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
-            "currency": "USD",
-            "unit": "task",
-            "method": "usage-estimate",
-            "complete": true,
-            "methodologyUrl": "https://cursor.com/cursorbench",
-            "notes": [
-              "Cursor applies published input, cache-read, cache-write and output token prices to observed task usage. This is a source-reported usage estimate, not an invoice or an all-in operating cost.",
-              "The published score and cost are rounded and belong to this exact reasoning-effort configuration."
-            ]
           }
         },
         {
@@ -10892,6 +10549,7 @@
         "hle",
         "gso",
         "mcp-atlas",
+        "cursorbench",
         "tau3-banking"
       ],
       "status": "ranked"
@@ -11617,7 +11275,7 @@
         },
         "coding": {
           "score": 94.7646404744255,
-          "rank": 2,
+          "rank": 1,
           "sources": 2,
           "sourceIds": [
             "livebench",
@@ -11626,7 +11284,7 @@
         },
         "agentic": {
           "score": 90.61403508771929,
-          "rank": 4,
+          "rank": 3,
           "sources": 2,
           "sourceIds": [
             "livebench",
@@ -11926,7 +11584,7 @@
       "releaseDate": "2026-11-17",
       "openWeights": false,
       "overall": 76.85188990549284,
-      "rank": 12,
+      "rank": 11,
       "coverage": {
         "used": 6,
         "total": 13,
@@ -12257,7 +11915,7 @@
       "releaseDate": "2026-09-03",
       "openWeights": false,
       "overall": 86.75275299086148,
-      "rank": 6,
+      "rank": 5,
       "coverage": {
         "used": 9,
         "total": 13,
@@ -12291,7 +11949,7 @@
         },
         "agentic": {
           "score": 92.96574770258981,
-          "rank": 1,
+          "rank": 2,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -12676,7 +12334,7 @@
         },
         "coding": {
           "score": 35.14302187393366,
-          "rank": 44,
+          "rank": 45,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -12686,7 +12344,7 @@
         },
         "agentic": {
           "score": 31.23642439431913,
-          "rank": 39,
+          "rank": 38,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -13038,7 +12696,7 @@
         },
         "coding": {
           "score": 76.36653252850437,
-          "rank": 13,
+          "rank": 12,
           "sources": 2,
           "sourceIds": [
             "terminal-bench-4",
@@ -13047,7 +12705,7 @@
         },
         "agentic": {
           "score": 71.19047619047619,
-          "rank": 16,
+          "rank": 18,
           "sources": 2,
           "sourceIds": [
             "terminal-bench-4",
@@ -13369,7 +13027,7 @@
       "vendor": "SpaceXAI",
       "openWeights": false,
       "overall": 34.33594062891908,
-      "rank": 39,
+      "rank": 40,
       "coverage": {
         "used": 6,
         "total": 13,
@@ -13389,7 +13047,7 @@
         },
         "coding": {
           "score": 26.559356136820924,
-          "rank": 50,
+          "rank": 51,
           "sources": 2,
           "sourceIds": [
             "terminal-bench-4",
@@ -13577,8 +13235,8 @@
       "name": "Grok 4.6",
       "vendor": "SpaceXAI",
       "openWeights": false,
-      "overall": 36.334562398313324,
-      "rank": 37,
+      "overall": 35.56925627586435,
+      "rank": 39,
       "coverage": {
         "used": 7,
         "total": 13,
@@ -13598,8 +13256,8 @@
           ]
         },
         "coding": {
-          "score": 41.85331285961383,
-          "rank": 38,
+          "score": 40.514027145328114,
+          "rank": 40,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -13609,8 +13267,8 @@
           ]
         },
         "agentic": {
-          "score": 31.300125313283207,
-          "rank": 38,
+          "score": 29.960839598997495,
+          "rank": 39,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -13681,25 +13339,25 @@
           "sourceId": "cursorbench",
           "rawName": "Grok 4.6 Extra High",
           "modelId": "grok-4-6",
-          "score": 41.4,
+          "score": 44.3,
           "metrics": {},
-          "percentile": 26.190476190476193,
+          "percentile": 20.833333333333336,
           "metricPercentiles": {
-            "overall": 26.190476190476193
+            "overall": 20.833333333333336
           },
           "variant": "Extra High",
-          "harness": "Cursor · CursorBench 4.0",
+          "harness": "Cursor · CursorBench 4.1",
           "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
-          "rankInSource": 16,
-          "runId": "cursorbench-4.0:Grok 4.6 Extra High",
+          "sourceSize": 12,
+          "rankInSource": 10,
+          "runId": "cursorbench-4.1:Grok 4.6 Extra High",
           "cost": {
-            "usd": 6.1,
+            "usd": 5.26,
             "upperBound": false,
             "statistic": "mean",
             "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
+            "fetchedAt": "2026-12-01T10:10:50.583Z",
+            "scope": "CursorBench 4.1 · average model token cost per task",
             "currency": "USD",
             "unit": "task",
             "method": "usage-estimate",
@@ -13958,8 +13616,8 @@
       "vendor": "SpaceXAI",
       "releaseDate": "2026-09-21",
       "openWeights": false,
-      "overall": 44.06532484310803,
-      "rank": 31,
+      "overall": 43.098062938346125,
+      "rank": 32,
       "coverage": {
         "used": 8,
         "total": 13,
@@ -13980,8 +13638,8 @@
           ]
         },
         "coding": {
-          "score": 52.70659041971125,
-          "rank": 25,
+          "score": 50.77206661018744,
+          "rank": 26,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -13991,8 +13649,8 @@
           ]
         },
         "agentic": {
-          "score": 55.39160401002506,
-          "rank": 25,
+          "score": 53.45708020050125,
+          "rank": 23,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -14082,25 +13740,25 @@
           "sourceId": "cursorbench",
           "rawName": "Grok 4.7 Extra High",
           "modelId": "grok-4-7",
-          "score": 46.3,
+          "score": 48.6,
           "metrics": {},
-          "percentile": 45.23809523809524,
+          "percentile": 37.5,
           "metricPercentiles": {
-            "overall": 45.23809523809524
+            "overall": 37.5
           },
           "variant": "Extra High",
-          "harness": "Cursor · CursorBench 4.0",
+          "harness": "Cursor · CursorBench 4.1",
           "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
-          "rankInSource": 12,
-          "runId": "cursorbench-4.0:Grok 4.7 Extra High",
+          "sourceSize": 12,
+          "rankInSource": 8,
+          "runId": "cursorbench-4.1:Grok 4.7 Extra High",
           "cost": {
-            "usd": 6.01,
+            "usd": 10.19,
             "upperBound": false,
             "statistic": "mean",
             "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
+            "fetchedAt": "2026-12-01T10:10:50.583Z",
+            "scope": "CursorBench 4.1 · average model token cost per task",
             "currency": "USD",
             "unit": "task",
             "method": "usage-estimate",
@@ -14532,7 +14190,7 @@
         },
         "agentic": {
           "score": 11.360713876193753,
-          "rank": 48,
+          "rank": 47,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -14896,7 +14554,7 @@
         },
         "coding": {
           "score": 25.194588584136397,
-          "rank": 51,
+          "rank": 52,
           "sources": 2,
           "sourceIds": [
             "livebench",
@@ -15147,7 +14805,7 @@
       "releaseDate": "2026-11-05",
       "openWeights": false,
       "overall": 44.37574784779611,
-      "rank": 30,
+      "rank": 31,
       "coverage": {
         "used": 7,
         "total": 13,
@@ -15179,7 +14837,7 @@
         },
         "agentic": {
           "score": 56.868096166341786,
-          "rank": 24,
+          "rank": 22,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -15774,7 +15432,7 @@
         },
         "coding": {
           "score": 47.10499841152176,
-          "rank": 32,
+          "rank": 31,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -16132,7 +15790,7 @@
       "releaseDate": "2026-10-23",
       "openWeights": false,
       "overall": 68.09079455651948,
-      "rank": 17,
+      "rank": 16,
       "coverage": {
         "used": 6,
         "total": 13,
@@ -16164,7 +15822,7 @@
         },
         "agentic": {
           "score": 71.36591478696742,
-          "rank": 15,
+          "rank": 17,
           "sources": 2,
           "sourceIds": [
             "livebench",
@@ -16577,7 +16235,7 @@
         },
         "coding": {
           "score": 45.02850435949028,
-          "rank": 34,
+          "rank": 35,
           "sources": 2,
           "sourceIds": [
             "terminal-bench-4",
@@ -17201,7 +16859,7 @@
         },
         "coding": {
           "score": 39.27051588282129,
-          "rank": 40,
+          "rank": 41,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -17464,7 +17122,7 @@
         },
         "coding": {
           "score": 52.25916904938402,
-          "rank": 27,
+          "rank": 25,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -18202,7 +17860,7 @@
       "name": "Muse Spark 1.3",
       "vendor": "Meta",
       "openWeights": false,
-      "overall": 51.273540364997,
+      "overall": 48.198143539600174,
       "rank": 25,
       "coverage": {
         "used": 6,
@@ -18223,8 +17881,8 @@
           ]
         },
         "coding": {
-          "score": 50.82556743972608,
-          "rank": 28,
+          "score": 46.21247220163084,
+          "rank": 33,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -18234,8 +17892,8 @@
           ]
         },
         "agentic": {
-          "score": 39.70342522974102,
-          "rank": 33,
+          "score": 33.55263157894737,
+          "rank": 37,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -18286,25 +17944,25 @@
           "sourceId": "cursorbench",
           "rawName": "Muse Spark 1.3 Max",
           "modelId": "muse-spark-1-3",
-          "score": 41.6,
+          "score": 41.9,
           "metrics": {},
-          "percentile": 30.952380952380953,
+          "percentile": 12.5,
           "metricPercentiles": {
-            "overall": 30.952380952380953
+            "overall": 12.5
           },
           "variant": "Max",
-          "harness": "Cursor · CursorBench 4.0",
+          "harness": "Cursor · CursorBench 4.1",
           "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
-          "rankInSource": 15,
-          "runId": "cursorbench-4.0:Muse Spark 1.3 Max",
+          "sourceSize": 12,
+          "rankInSource": 11,
+          "runId": "cursorbench-4.1:Muse Spark 1.3 Max",
           "cost": {
-            "usd": 2.64,
+            "usd": 2.89,
             "upperBound": false,
             "statistic": "mean",
             "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
+            "fetchedAt": "2026-12-01T10:10:50.583Z",
+            "scope": "CursorBench 4.1 · average model token cost per task",
             "currency": "USD",
             "unit": "task",
             "method": "usage-estimate",
@@ -18585,7 +18243,7 @@
         },
         "coding": {
           "score": 22.817999615627485,
-          "rank": 53,
+          "rank": 54,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -18866,14 +18524,14 @@
       "vendor": "Meta",
       "releaseDate": "2026-10-12",
       "openWeights": false,
-      "overall": 70.74774929619515,
-      "rank": 16,
+      "overall": 72.04015629829132,
+      "rank": 15,
       "coverage": {
-        "used": 6,
+        "used": 5,
         "total": 13,
         "general": 2,
-        "coding": 3,
-        "agentic": 2,
+        "coding": 2,
+        "agentic": 1,
         "reasoning": 2
       },
       "categories": {
@@ -18887,22 +18545,20 @@
           ]
         },
         "coding": {
-          "score": 68.72904091213951,
-          "rank": 18,
-          "sources": 3,
-          "sourceIds": [
-            "terminal-bench-4",
-            "code-arena-webdev",
-            "cursorbench"
-          ]
-        },
-        "agentic": {
-          "score": 69.64285714285714,
-          "rank": 17,
+          "score": 70.95070422535211,
+          "rank": 16,
           "sources": 2,
           "sourceIds": [
             "terminal-bench-4",
-            "cursorbench"
+            "code-arena-webdev"
+          ]
+        },
+        "agentic": {
+          "score": null,
+          "rank": null,
+          "sources": 1,
+          "sourceIds": [
+            "terminal-bench-4"
           ]
         },
         "reasoning": {
@@ -18959,40 +18615,6 @@
             "unit": "task",
             "method": "reported",
             "complete": true
-          }
-        },
-        {
-          "sourceId": "cursorbench",
-          "rawName": "Muse Wonder Max",
-          "modelId": "muse-wonder",
-          "score": 50.4,
-          "metrics": {},
-          "percentile": 64.28571428571429,
-          "metricPercentiles": {
-            "overall": 64.28571428571429
-          },
-          "variant": "Max",
-          "harness": "Cursor · CursorBench 4.0",
-          "url": "https://cursor.com/cursorbench",
-          "sourceSize": 21,
-          "rankInSource": 8,
-          "runId": "cursorbench-4.0:Muse Wonder Max",
-          "cost": {
-            "usd": 5.25,
-            "upperBound": false,
-            "statistic": "mean",
-            "sourceUrl": "https://cursor.com/cursorbench",
-            "fetchedAt": "2026-11-17T21:00:17.321Z",
-            "scope": "CursorBench 4.0 · average model token cost per task",
-            "currency": "USD",
-            "unit": "task",
-            "method": "usage-estimate",
-            "complete": true,
-            "methodologyUrl": "https://cursor.com/cursorbench",
-            "notes": [
-              "Cursor applies published input, cache-read, cache-write and output token prices to observed task usage. This is a source-reported usage estimate, not an invoice or an all-in operating cost.",
-              "The published score and cost are rounded and belong to this exact reasoning-effort configuration."
-            ]
           }
         },
         {
@@ -19083,6 +18705,7 @@
         "gso",
         "arc-agi-3",
         "mcp-atlas",
+        "cursorbench",
         "tau3-banking"
       ],
       "status": "ranked"
@@ -19394,7 +19017,7 @@
         },
         "agentic": {
           "score": 5.075187969924812,
-          "rank": 50,
+          "rank": 49,
           "sources": 2,
           "sourceIds": [
             "livebench",
@@ -19655,7 +19278,7 @@
         },
         "coding": {
           "score": 38.723128243143066,
-          "rank": 41,
+          "rank": 42,
           "sources": 2,
           "sourceIds": [
             "livebench",
@@ -20032,7 +19655,7 @@
         },
         "coding": {
           "score": 47.01630837657524,
-          "rank": 33,
+          "rank": 32,
           "sources": 3,
           "sourceIds": [
             "livebench",
