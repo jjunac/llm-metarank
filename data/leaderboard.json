@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:06:22.384Z",
+  "generatedAt": "2026-12-06T22:29:38.015Z",
   "methodologyVersion": "1.4",
   "sourceCount": 13,
   "trackedModelCount": 84,
@@ -112,18 +112,16 @@
       },
       "dataDate": "2026-11-22",
       "sourceUpdatedAt": "2026-11-22",
-      "fetchedAt": "2026-11-26T22:39:43.088Z",
+      "fetchedAt": "2026-12-06T22:29:26.684Z",
       "entryCount": 427,
       "mappedCount": 65,
-      "warnings": [
-        "Refresh failed 2026-12-06T21:06:15.778Z: page.goto: net::ERR_CERT_DATE_INVALID at https://arena.ai/leaderboard/chat/text\nCall log:\n\u001b[2m  - navigating to \"https://arena.ai/leaderboard/chat/text\", waiting until \"domcontentloaded\"\u001b[22m\n"
-      ],
-      "status": "stale",
+      "warnings": [],
+      "status": "current",
       "costCoverage": {
-        "status": "stale",
+        "status": "partial",
         "reportedEntries": 112,
         "mappedModels": 58,
-        "usableModels": 0,
+        "usableModels": 58,
         "runTotalEntries": 0,
         "statistics": [
           "median"
@@ -342,25 +340,23 @@
         "url": "https://arena.ai/leaderboard/code/webdev",
         "note": "Reported Cost/Task (P50), a median kept separate from benchmark means. P50 is available only in single-benchmark views; API Price $/M is never substituted."
       },
-      "dataDate": "2026-11-23",
-      "sourceUpdatedAt": "2026-11-23",
-      "fetchedAt": "2026-11-26T22:39:52.882Z",
-      "entryCount": 163,
-      "mappedCount": 71,
-      "warnings": [
-        "Refresh failed 2026-12-06T21:06:19.988Z: page.goto: net::ERR_CERT_DATE_INVALID at https://arena.ai/leaderboard/code/webdev\nCall log:\n\u001b[2m  - navigating to \"https://arena.ai/leaderboard/code/webdev\", waiting until \"domcontentloaded\"\u001b[22m\n"
-      ],
-      "status": "stale",
+      "dataDate": "2026-12-04",
+      "sourceUpdatedAt": "2026-12-04",
+      "fetchedAt": "2026-12-06T22:29:33.846Z",
+      "entryCount": 166,
+      "mappedCount": 74,
+      "warnings": [],
+      "status": "current",
       "costCoverage": {
-        "status": "stale",
-        "reportedEntries": 114,
-        "mappedModels": 63,
-        "usableModels": 0,
+        "status": "partial",
+        "reportedEntries": 117,
+        "mappedModels": 66,
+        "usableModels": 66,
         "runTotalEntries": 0,
         "statistics": [
           "median"
         ],
-        "note": "Reported median (P50) cost per task from the Cost/Task (P50) column (114/163 rows). P50 is available only in single-benchmark views and is never pooled with means; API Price $/M is never substituted.",
+        "note": "Reported median (P50) cost per task from the Cost/Task (P50) column (117/166 rows). P50 is available only in single-benchmark views and is never pooled with means; API Price $/M is never substituted.",
         "url": "https://arena.ai/leaderboard/code/webdev"
       }
     },
@@ -624,7 +620,7 @@
       "name": "Beam 1.0",
       "vendor": "Reflection",
       "releaseDate": "2026-10-16",
-      "overall": 9.261724191301656,
+      "overall": 9.154662904662905,
       "rank": null,
       "coverage": {
         "used": 4,
@@ -637,7 +633,7 @@
       "categories": {
         "general": {
           "score": 7.884615384615385,
-          "rank": 49,
+          "rank": 50,
           "sources": 2,
           "sourceIds": [
             "artificial-analysis",
@@ -645,8 +641,8 @@
           ]
         },
         "coding": {
-          "score": 10.638832997987926,
-          "rank": 59,
+          "score": 10.424710424710424,
+          "rank": 61,
           "sources": 2,
           "sourceIds": [
             "terminal-bench-4",
@@ -693,13 +689,13 @@
           "modelId": "beam-1-0",
           "score": 1437,
           "metrics": {},
-          "percentile": 10.56338028169014,
+          "percentile": 10.135135135135135,
           "metricPercentiles": {
-            "overall": 10.56338028169014
+            "overall": 10.135135135135135
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 64,
+          "sourceSize": 74,
+          "rankInSource": 67,
           "runId": "https://arena.ai/leaderboard/code/webdev:Beam 1.0 501B A23B",
           "costUnavailableReason": "The source does not report a numeric median task cost for this run."
         },
@@ -771,7 +767,7 @@
       "name": "Claude Fable 5",
       "vendor": "Anthropic",
       "openWeights": false,
-      "overall": 72.28275903455219,
+      "overall": 72.318106252998,
       "rank": 13,
       "coverage": {
         "used": 7,
@@ -791,7 +787,7 @@
           ]
         },
         "coding": {
-          "score": 72.51914263357925,
+          "score": 72.60161947661948,
           "rank": 14,
           "sources": 3,
           "sourceIds": [
@@ -824,23 +820,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Claude Fable 5 (High)",
           "modelId": "claude-fable-5",
-          "score": 1626,
+          "score": 1625,
           "metrics": {},
-          "percentile": 60.56338028169014,
+          "percentile": 60.810810810810814,
           "metricPercentiles": {
-            "overall": 60.56338028169014
+            "overall": 60.810810810810814
           },
           "variant": "High",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 29,
+          "sourceSize": 74,
+          "rankInSource": 30,
           "runId": "https://arena.ai/leaderboard/code/webdev:Claude Fable 5 (High)",
           "cost": {
             "usd": 3.05792925,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -900,11 +896,11 @@
           "rankInSource": 6,
           "runId": "https://arena.ai/leaderboard/chat/text:Claude Fable 5 (High)",
           "cost": {
-            "usd": 0.139745,
+            "usd": 0.13958,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -996,7 +992,7 @@
       "vendor": "Anthropic",
       "releaseDate": "2026-09-01",
       "openWeights": false,
-      "overall": 89.14164044228565,
+      "overall": 89.20825635397199,
       "rank": 4,
       "coverage": {
         "used": 9,
@@ -1018,7 +1014,7 @@
           ]
         },
         "coding": {
-          "score": 90.70296780684104,
+          "score": 90.82287644787645,
           "rank": 4,
           "sources": 5,
           "sourceIds": [
@@ -1057,21 +1053,21 @@
           "modelId": "claude-fable-5-1",
           "score": 1742,
           "metrics": {},
-          "percentile": 85.2112676056338,
+          "percentile": 85.8108108108108,
           "metricPercentiles": {
-            "overall": 85.2112676056338
+            "overall": 85.8108108108108
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
+          "sourceSize": 74,
           "rankInSource": 11,
           "runId": "https://arena.ai/leaderboard/code/webdev:Claude Fable 5.1 (Max)",
           "cost": {
-            "usd": 11.53854925,
+            "usd": 11.5670535,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -1297,11 +1293,11 @@
           "rankInSource": 9,
           "runId": "https://arena.ai/leaderboard/chat/text:Claude Fable 5.1 (Max)",
           "cost": {
-            "usd": 0.45849,
+            "usd": 0.456665,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -1389,7 +1385,7 @@
       "vendor": "Anthropic",
       "releaseDate": "2026-11-09",
       "openWeights": false,
-      "overall": 91.41654460106129,
+      "overall": 91.32409802974146,
       "rank": 2,
       "coverage": {
         "used": 7,
@@ -1411,7 +1407,7 @@
           ]
         },
         "coding": {
-          "score": 77.84649070895964,
+          "score": 77.63078204254676,
           "rank": 8,
           "sources": 3,
           "sourceIds": [
@@ -1483,23 +1479,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Claude Fable 5.2 (xHigh)",
           "modelId": "claude-fable-5-2",
-          "score": 1822,
+          "score": 1818,
           "metrics": {},
-          "percentile": 99.29577464788733,
+          "percentile": 98.64864864864865,
           "metricPercentiles": {
-            "overall": 99.29577464788733
+            "overall": 98.64864864864865
           },
           "variant": "xHigh",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 1,
+          "sourceSize": 74,
+          "rankInSource": 2,
           "runId": "https://arena.ai/leaderboard/code/webdev:Claude Fable 5.2 (xHigh)",
           "cost": {
-            "usd": 11.8165036,
+            "usd": 11.9639574,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -1726,11 +1722,11 @@
           "rankInSource": 8,
           "runId": "https://arena.ai/leaderboard/chat/text:Claude Fable 5.2 (Max)",
           "cost": {
-            "usd": 0.244896,
+            "usd": 0.249263,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -1755,7 +1751,7 @@
       "vendor": "Anthropic",
       "releaseDate": "2025-10-01",
       "openWeights": false,
-      "overall": 2.6796175915894223,
+      "overall": 2.672480172480172,
       "rank": null,
       "coverage": {
         "used": 4,
@@ -1775,8 +1771,8 @@
           ]
         },
         "coding": {
-          "score": 1.7410015649452268,
-          "rank": 65,
+          "score": 1.7267267267267266,
+          "rank": 67,
           "sources": 2,
           "sourceIds": [
             "swebench-pro-v2",
@@ -1805,20 +1801,20 @@
           "modelId": "claude-haiku-4-5",
           "score": 1330,
           "metrics": {},
-          "percentile": 0.7042253521126761,
+          "percentile": 0.6756756756756757,
           "metricPercentiles": {
-            "overall": 0.7042253521126761
+            "overall": 0.6756756756756757
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 71,
+          "sourceSize": 74,
+          "rankInSource": 74,
           "runId": "https://arena.ai/leaderboard/code/webdev:Claude Haiku 4.5 (20251001)",
           "cost": {
-            "usd": 0.31322918,
+            "usd": 0.31318855,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -1841,11 +1837,11 @@
           "rankInSource": 62,
           "runId": "https://arena.ai/leaderboard/chat/text:Claude Haiku 4.5 (20251001)",
           "cost": {
-            "usd": 0.008117,
+            "usd": 0.008102,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -1905,7 +1901,7 @@
       "vendor": "Anthropic",
       "releaseDate": "2026-10-07",
       "openWeights": false,
-      "overall": 38.959073123713004,
+      "overall": 39.032350626567975,
       "rank": 34,
       "coverage": {
         "used": 10,
@@ -1918,7 +1914,7 @@
       "categories": {
         "general": {
           "score": 32.56410256410256,
-          "rank": 36,
+          "rank": 37,
           "sources": 4,
           "sourceIds": [
             "artificial-analysis",
@@ -1928,8 +1924,8 @@
           ]
         },
         "coding": {
-          "score": 41.426993332544285,
-          "rank": 38,
+          "score": 41.57354833825421,
+          "rank": 40,
           "sources": 5,
           "sourceIds": [
             "livebench",
@@ -2004,23 +2000,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Claude Haiku 5.5 (High)",
           "modelId": "claude-haiku-5-5",
-          "score": 1595,
+          "score": 1593,
           "metrics": {},
-          "percentile": 48.59154929577465,
+          "percentile": 49.32432432432432,
           "metricPercentiles": {
-            "overall": 48.59154929577465
+            "overall": 49.32432432432432
           },
           "variant": "High",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 37,
+          "sourceSize": 74,
+          "rankInSource": 38,
           "runId": "https://arena.ai/leaderboard/code/webdev:Claude Haiku 5.5 (High)",
           "cost": {
-            "usd": 0.12102105,
+            "usd": 0.12404017,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -2262,11 +2258,11 @@
           "rankInSource": 61,
           "runId": "https://arena.ai/leaderboard/chat/text:Claude Haiku 5.5 (High)",
           "cost": {
-            "usd": 0.00191774,
+            "usd": 0.0019128,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -2338,7 +2334,7 @@
       "vendor": "Anthropic",
       "releaseDate": "2025-11-01",
       "openWeights": false,
-      "overall": 17.39334950701731,
+      "overall": 17.50300954625481,
       "rank": 47,
       "coverage": {
         "used": 7,
@@ -2350,8 +2346,8 @@
       },
       "categories": {
         "general": {
-          "score": 25.384615384615383,
-          "rank": 39,
+          "score": 26.153846153846153,
+          "rank": 40,
           "sources": 2,
           "sourceIds": [
             "lmarena-text",
@@ -2359,8 +2355,8 @@
           ]
         },
         "coding": {
-          "score": 23.569542253521128,
-          "rank": 53,
+          "score": 23.18412162162162,
+          "rank": 55,
           "sources": 2,
           "sourceIds": [
             "gso",
@@ -2391,16 +2387,16 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Claude Opus 4.5 (High, 32K, 20251101)",
           "modelId": "claude-opus-4-5",
-          "score": 1494,
+          "score": 1493,
           "metrics": {},
-          "percentile": 19.014084507042252,
+          "percentile": 18.243243243243242,
           "metricPercentiles": {
-            "overall": 19.014084507042252
+            "overall": 18.243243243243242
           },
           "variant": "High, 32K, 20251101",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 58,
+          "sourceSize": 74,
+          "rankInSource": 61,
           "runId": "https://arena.ai/leaderboard/code/webdev:Claude Opus 4.5 (High, 32K, 20251101)",
           "costUnavailableReason": "The source does not report a numeric median task cost for this run."
         },
@@ -2460,14 +2456,14 @@
           "modelId": "claude-opus-4-5",
           "score": 1473,
           "metrics": {},
-          "percentile": 40.76923076923077,
+          "percentile": 42.30769230769231,
           "metricPercentiles": {
-            "overall": 40.76923076923077
+            "overall": 42.30769230769231
           },
           "variant": "High, 32K, 20251101",
           "url": "https://arena.ai/leaderboard/chat/text",
           "sourceSize": 65,
-          "rankInSource": 38,
+          "rankInSource": 37,
           "runId": "https://arena.ai/leaderboard/chat/text:Claude Opus 4.5 (High, 32K, 20251101)",
           "costUnavailableReason": "The source does not report a numeric median task cost for this run."
         },
@@ -2523,8 +2519,8 @@
       "vendor": "Anthropic",
       "releaseDate": "2025-12-17",
       "openWeights": false,
-      "overall": 40.61110390406304,
-      "rank": 32,
+      "overall": 40.45764939321417,
+      "rank": 33,
       "coverage": {
         "used": 8,
         "total": 13,
@@ -2544,8 +2540,8 @@
           ]
         },
         "coding": {
-          "score": 44.828345070422536,
-          "rank": 36,
+          "score": 44.214527027027025,
+          "rank": 38,
           "sources": 2,
           "sourceIds": [
             "gso",
@@ -2596,23 +2592,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Claude Opus 4.6 (High)",
           "modelId": "claude-opus-4-6",
-          "score": 1546,
+          "score": 1547,
           "metrics": {},
-          "percentile": 30.28169014084507,
+          "percentile": 29.054054054054053,
           "metricPercentiles": {
-            "overall": 30.28169014084507
+            "overall": 29.054054054054053
           },
           "variant": "High",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 50,
+          "sourceSize": 74,
+          "rankInSource": 53,
           "runId": "https://arena.ai/leaderboard/code/webdev:Claude Opus 4.6 (High)",
           "cost": {
             "usd": 1.67146163,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -2687,11 +2683,11 @@
           "rankInSource": 7,
           "runId": "https://arena.ai/leaderboard/chat/text:Claude Opus 4.6 (High)",
           "cost": {
-            "usd": 0.073075,
+            "usd": 0.0730025,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -2750,7 +2746,7 @@
       "vendor": "Anthropic",
       "releaseDate": "2026-04-16",
       "openWeights": false,
-      "overall": 47.68089619588808,
+      "overall": 47.506029427711454,
       "rank": 26,
       "coverage": {
         "used": 8,
@@ -2771,8 +2767,8 @@
           ]
         },
         "coding": {
-          "score": 50.06602112676056,
-          "rank": 27,
+          "score": 49.36655405405405,
+          "rank": 29,
           "sources": 2,
           "sourceIds": [
             "gso",
@@ -2825,21 +2821,21 @@
           "modelId": "claude-opus-4-7",
           "score": 1557,
           "metrics": {},
-          "percentile": 34.50704225352113,
+          "percentile": 33.108108108108105,
           "metricPercentiles": {
-            "overall": 34.50704225352113
+            "overall": 33.108108108108105
           },
           "variant": "High",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 47,
+          "sourceSize": 74,
+          "rankInSource": 50,
           "runId": "https://arena.ai/leaderboard/code/webdev:Claude Opus 4.7 (High)",
           "cost": {
-            "usd": 1.33035787,
+            "usd": 1.330245,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -2914,11 +2910,11 @@
           "rankInSource": 10,
           "runId": "https://arena.ai/leaderboard/chat/text:Claude Opus 4.7 (High)",
           "cost": {
-            "usd": 0.06166,
+            "usd": 0.06161,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -2977,8 +2973,8 @@
       "vendor": "Anthropic",
       "releaseDate": "2026-06-01",
       "openWeights": false,
-      "overall": 53.608313651182506,
-      "rank": 23,
+      "overall": 53.44058430211513,
+      "rank": 24,
       "coverage": {
         "used": 8,
         "total": 13,
@@ -2997,8 +2993,8 @@
           ]
         },
         "coding": {
-          "score": 50.46738765928907,
-          "rank": 26,
+          "score": 50.020109395109394,
+          "rank": 28,
           "sources": 3,
           "sourceIds": [
             "terminal-bench-4",
@@ -3050,23 +3046,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Claude Opus 4.8 (High)",
           "modelId": "claude-opus-4-8",
-          "score": 1556,
+          "score": 1555,
           "metrics": {},
-          "percentile": 33.098591549295776,
+          "percentile": 31.756756756756754,
           "metricPercentiles": {
-            "overall": 33.098591549295776
+            "overall": 31.756756756756754
           },
           "variant": "High",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 48,
+          "sourceSize": 74,
+          "rankInSource": 51,
           "runId": "https://arena.ai/leaderboard/code/webdev:Claude Opus 4.8 (High)",
           "cost": {
-            "usd": 1.69970313,
+            "usd": 1.70032,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -3126,11 +3122,11 @@
           "rankInSource": 25,
           "runId": "https://arena.ai/leaderboard/chat/text:Claude Opus 4.8 (High)",
           "cost": {
-            "usd": 0.06575,
+            "usd": 0.06561875,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -3221,7 +3217,7 @@
       "name": "Claude Opus 5",
       "vendor": "Anthropic",
       "openWeights": false,
-      "overall": 81.59060318556612,
+      "overall": 81.68695834354101,
       "rank": 8,
       "coverage": {
         "used": 8,
@@ -3241,7 +3237,7 @@
           ]
         },
         "coding": {
-          "score": 86.78366495267903,
+          "score": 87.04061204061203,
           "rank": 7,
           "sources": 3,
           "sourceIds": [
@@ -3296,21 +3292,21 @@
           "modelId": "claude-opus-5",
           "score": 1692,
           "metrics": {},
-          "percentile": 80.98591549295774,
+          "percentile": 81.75675675675676,
           "metricPercentiles": {
-            "overall": 80.98591549295774
+            "overall": 81.75675675675676
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
+          "sourceSize": 74,
           "rankInSource": 14,
           "runId": "https://arena.ai/leaderboard/code/webdev:Claude Opus 5 (Max)",
           "cost": {
-            "usd": 4.77460912,
+            "usd": 4.776284,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -3353,11 +3349,11 @@
           "rankInSource": 16,
           "runId": "https://arena.ai/leaderboard/chat/text:Claude Opus 5 (High)",
           "cost": {
-            "usd": 0.12427,
+            "usd": 0.12414,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -3466,7 +3462,7 @@
       "vendor": "Anthropic",
       "releaseDate": "2026-09-22",
       "openWeights": false,
-      "overall": 87.57969768930724,
+      "overall": 87.67486327743057,
       "rank": 5,
       "coverage": {
         "used": 8,
@@ -3488,7 +3484,7 @@
           ]
         },
         "coding": {
-          "score": 87.21692902513118,
+          "score": 87.40726020137785,
           "rank": 6,
           "sources": 4,
           "sourceIds": [
@@ -3542,23 +3538,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Claude Opus 5.5 (Max)",
           "modelId": "claude-opus-5-5",
-          "score": 1820,
+          "score": 1818,
           "metrics": {},
-          "percentile": 97.88732394366197,
+          "percentile": 98.64864864864865,
           "metricPercentiles": {
-            "overall": 97.88732394366197
+            "overall": 98.64864864864865
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 2,
+          "sourceSize": 74,
+          "rankInSource": 1,
           "runId": "https://arena.ai/leaderboard/code/webdev:Claude Opus 5.5 (Max)",
           "cost": {
-            "usd": 8.9799692,
+            "usd": 8.9384933,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -3785,11 +3781,11 @@
           "rankInSource": 5,
           "runId": "https://arena.ai/leaderboard/chat/text:Claude Opus 5.5 (High)",
           "cost": {
-            "usd": 0.083088,
+            "usd": 0.082581,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -3861,7 +3857,7 @@
       "vendor": "Anthropic",
       "releaseDate": "2025-09-29",
       "openWeights": false,
-      "overall": 8.237589894235276,
+      "overall": 8.204281938392107,
       "rank": 51,
       "coverage": {
         "used": 6,
@@ -3874,7 +3870,7 @@
       "categories": {
         "general": {
           "score": 14.358974358974358,
-          "rank": 44,
+          "rank": 45,
           "sources": 2,
           "sourceIds": [
             "lmarena-text",
@@ -3882,8 +3878,8 @@
           ]
         },
         "coding": {
-          "score": 7.152288732394366,
-          "rank": 61,
+          "score": 7.052364864864865,
+          "rank": 63,
           "sources": 2,
           "sourceIds": [
             "gso",
@@ -3915,14 +3911,14 @@
           "modelId": "claude-sonnet-4-5",
           "score": 1394,
           "metrics": {},
-          "percentile": 4.929577464788732,
+          "percentile": 4.72972972972973,
           "metricPercentiles": {
-            "overall": 4.929577464788732
+            "overall": 4.72972972972973
           },
           "variant": "High, 32K, 20250929",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 68,
+          "sourceSize": 74,
+          "rankInSource": 71,
           "runId": "https://arena.ai/leaderboard/code/webdev:Claude Sonnet 4.5 (High, 32K, 20250929)",
           "costUnavailableReason": "The source does not report a numeric median task cost for this run."
         },
@@ -4026,7 +4022,7 @@
       "name": "Claude Sonnet 5",
       "vendor": "Anthropic",
       "openWeights": false,
-      "overall": 36.4510355447184,
+      "overall": 36.265462647877904,
       "rank": 36,
       "coverage": {
         "used": 6,
@@ -4046,8 +4042,8 @@
           ]
         },
         "coding": {
-          "score": 40.60875670690811,
-          "rank": 39,
+          "score": 40.33039736164736,
+          "rank": 41,
           "sources": 4,
           "sourceIds": [
             "swebench-pro-v2",
@@ -4078,23 +4074,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Claude Sonnet 5 (High)",
           "modelId": "claude-sonnet-5",
-          "score": 1539,
+          "score": 1540,
           "metrics": {},
-          "percentile": 27.464788732394368,
+          "percentile": 26.351351351351347,
           "metricPercentiles": {
-            "overall": 27.464788732394368
+            "overall": 26.351351351351347
           },
           "variant": "High",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 52,
+          "sourceSize": 74,
+          "rankInSource": 55,
           "runId": "https://arena.ai/leaderboard/code/webdev:Claude Sonnet 5 (High)",
           "cost": {
-            "usd": 0.9984828,
+            "usd": 0.9982105,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -4154,11 +4150,11 @@
           "rankInSource": 46,
           "runId": "https://arena.ai/leaderboard/chat/text:Claude Sonnet 5 (High)",
           "cost": {
-            "usd": 0.026874,
+            "usd": 0.026829,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -4234,7 +4230,7 @@
       "vendor": "Anthropic",
       "releaseDate": "2026-09-28",
       "openWeights": false,
-      "overall": 67.94266222174818,
+      "overall": 68.11078321381284,
       "rank": 17,
       "coverage": {
         "used": 10,
@@ -4246,7 +4242,7 @@
       },
       "categories": {
         "general": {
-          "score": 66.5018315018315,
+          "score": 66.88644688644689,
           "rank": 14,
           "sources": 4,
           "sourceIds": [
@@ -4257,7 +4253,7 @@
           ]
         },
         "coding": {
-          "score": 62.166923107271074,
+          "score": 62.19547278370808,
           "rank": 21,
           "sources": 5,
           "sourceIds": [
@@ -4333,23 +4329,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Claude Sonnet 5.5 (xHigh)",
           "modelId": "claude-sonnet-5-5",
-          "score": 1773,
+          "score": 1772,
           "metrics": {},
-          "percentile": 96.47887323943662,
+          "percentile": 96.62162162162163,
           "metricPercentiles": {
-            "overall": 96.47887323943662
+            "overall": 96.62162162162163
           },
           "variant": "xHigh",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
+          "sourceSize": 74,
           "rankInSource": 3,
           "runId": "https://arena.ai/leaderboard/code/webdev:Claude Sonnet 5.5 (xHigh)",
           "cost": {
-            "usd": 3.036594,
+            "usd": 3.0500596,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -4582,21 +4578,21 @@
           "modelId": "claude-sonnet-5-5",
           "score": 1473,
           "metrics": {},
-          "percentile": 40.76923076923077,
+          "percentile": 42.30769230769231,
           "metricPercentiles": {
-            "overall": 40.76923076923077
+            "overall": 42.30769230769231
           },
           "variant": "xHigh",
           "url": "https://arena.ai/leaderboard/chat/text",
           "sourceSize": 65,
-          "rankInSource": 39,
+          "rankInSource": 38,
           "runId": "https://arena.ai/leaderboard/chat/text:Claude Sonnet 5.5 (xHigh)",
           "cost": {
-            "usd": 0.043382,
+            "usd": 0.043214,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -4668,30 +4664,29 @@
       "vendor": "DeepSeek",
       "releaseDate": "2026-10-17",
       "openWeights": true,
-      "overall": 52.75871814741996,
-      "rank": 24,
+      "overall": 53.963675461761845,
+      "rank": 23,
       "coverage": {
-        "used": 7,
+        "used": 6,
         "total": 13,
-        "general": 3,
+        "general": 2,
         "coding": 3,
         "agentic": 3,
         "reasoning": 4
       },
       "categories": {
         "general": {
-          "score": 44.55433455433455,
+          "score": 44.52380952380952,
           "rank": 31,
-          "sources": 3,
+          "sources": 2,
           "sourceIds": [
             "artificial-analysis",
-            "livebench",
-            "lmarena-text"
+            "livebench"
           ]
         },
         "coding": {
-          "score": 69.01967359713838,
-          "rank": 16,
+          "score": 68.71514371514371,
+          "rank": 17,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -4762,23 +4757,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "DeepSeek-V4.1-Flash-20261017 (Max)",
           "modelId": "deepseek-v4-1-flash",
-          "score": 1659,
+          "score": 1660,
           "metrics": {},
-          "percentile": 72.53521126760563,
+          "percentile": 71.62162162162163,
           "metricPercentiles": {
-            "overall": 72.53521126760563
+            "overall": 71.62162162162163
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 20,
+          "sourceSize": 74,
+          "rankInSource": 21,
           "runId": "https://arena.ai/leaderboard/code/webdev:DeepSeek-V4.1-Flash-20261017 (Max)",
           "cost": {
-            "usd": 0.11351191,
+            "usd": 0.11288865,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -4956,34 +4951,6 @@
           }
         },
         {
-          "sourceId": "lmarena-text",
-          "rawName": "DeepSeek-V4.1-Flash-20260910 (Max)",
-          "modelId": "deepseek-v4-1-flash",
-          "score": 1474,
-          "metrics": {},
-          "percentile": 44.61538461538462,
-          "metricPercentiles": {
-            "overall": 44.61538461538462
-          },
-          "variant": "Max",
-          "url": "https://arena.ai/leaderboard/chat/text",
-          "sourceSize": 65,
-          "rankInSource": 36,
-          "runId": "https://arena.ai/leaderboard/chat/text:DeepSeek-V4.1-Flash-20260910 (Max)",
-          "cost": {
-            "usd": 0.00387261,
-            "upperBound": false,
-            "statistic": "median",
-            "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
-            "scope": "Arena · Cost/Task (P50)",
-            "currency": "USD",
-            "unit": "task",
-            "method": "reported",
-            "complete": true
-          }
-        },
-        {
           "sourceId": "terminal-bench-4",
           "rawName": "DeepSeek V4.1 Flash 1017",
           "modelId": "deepseek-v4-1-flash",
@@ -5018,6 +4985,7 @@
         }
       ],
       "missingSourceIds": [
+        "lmarena-text",
         "swebench-pro-v2",
         "hle",
         "gso",
@@ -5032,7 +5000,7 @@
       "name": "DeepSeek V4 Pro",
       "vendor": "DeepSeek",
       "releaseDate": "2026-08-13",
-      "overall": 27.882124341004744,
+      "overall": 27.798854451396824,
       "rank": null,
       "coverage": {
         "used": 4,
@@ -5052,8 +5020,8 @@
           ]
         },
         "coding": {
-          "score": 27.32226693494299,
-          "rank": 49,
+          "score": 27.155727155727156,
+          "rank": 51,
           "sources": 2,
           "sourceIds": [
             "terminal-bench-4",
@@ -5084,21 +5052,21 @@
           "modelId": "deepseek-v4-pro",
           "score": 1581,
           "metrics": {},
-          "percentile": 41.54929577464789,
+          "percentile": 41.21621621621622,
           "metricPercentiles": {
-            "overall": 41.54929577464789
+            "overall": 41.21621621621622
           },
           "variant": "High, 20260813",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 42,
+          "sourceSize": 74,
+          "rankInSource": 44,
           "runId": "https://arena.ai/leaderboard/code/webdev:DeepSeek-V4-Pro (High, 20260813)",
           "cost": {
-            "usd": 0.37146989,
+            "usd": 0.37071693,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -5141,11 +5109,11 @@
           "rankInSource": 45,
           "runId": "https://arena.ai/leaderboard/chat/text:DeepSeek-V4-Pro (High, 20260813)",
           "cost": {
-            "usd": 0.01188333,
+            "usd": 0.01187041,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -5517,13 +5485,13 @@
       "vendor": "Baidu",
       "releaseDate": "2026-11-23",
       "openWeights": true,
-      "overall": 25,
+      "overall": 38.85135135135135,
       "rank": null,
       "coverage": {
-        "used": 1,
+        "used": 2,
         "total": 13,
         "general": 1,
-        "coding": 0,
+        "coding": 1,
         "agentic": 0,
         "reasoning": 1
       },
@@ -5539,8 +5507,10 @@
         "coding": {
           "score": null,
           "rank": null,
-          "sources": 0,
-          "sourceIds": []
+          "sources": 1,
+          "sourceIds": [
+            "code-arena-webdev"
+          ]
         },
         "agentic": {
           "score": null,
@@ -5573,6 +5543,33 @@
           "rankInSource": 23,
           "runId": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
           "costUnavailableReason": "Task-cost methodology not verified for Intelligence Index v5.0.2."
+        },
+        {
+          "sourceId": "code-arena-webdev",
+          "rawName": "Ernie 5.5 Flash Preview",
+          "modelId": "ernie-5-5-flash",
+          "score": 1613,
+          "metrics": {},
+          "percentile": 52.702702702702695,
+          "metricPercentiles": {
+            "overall": 52.702702702702695
+          },
+          "url": "https://arena.ai/leaderboard/code/webdev",
+          "sourceSize": 74,
+          "rankInSource": 35,
+          "runId": "https://arena.ai/leaderboard/code/webdev:Ernie 5.5 Flash Preview",
+          "cost": {
+            "usd": 1.61439196,
+            "upperBound": false,
+            "statistic": "median",
+            "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
+            "scope": "Arena · Cost/Task (P50)",
+            "currency": "USD",
+            "unit": "task",
+            "method": "reported",
+            "complete": true
+          }
         }
       ],
       "missingSourceIds": [
@@ -5583,7 +5580,6 @@
         "hle",
         "gso",
         "arc-agi-3",
-        "code-arena-webdev",
         "mcp-atlas",
         "cursorbench",
         "tau3-banking",
@@ -5597,7 +5593,7 @@
       "vendor": "Google",
       "releaseDate": "2026-03-05",
       "openWeights": false,
-      "overall": 33.616369401121226,
+      "overall": 33.54975348943489,
       "rank": 41,
       "coverage": {
         "used": 9,
@@ -5618,8 +5614,8 @@
           ]
         },
         "coding": {
-          "score": 14.999021909233177,
-          "rank": 57,
+          "score": 14.799174174174174,
+          "rank": 59,
           "sources": 3,
           "sourceIds": [
             "terminal-bench-4",
@@ -5671,22 +5667,22 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Gemini 3.1 Pro Preview",
           "modelId": "gemini-3-1-pro",
-          "score": 1446,
+          "score": 1447,
           "metrics": {},
-          "percentile": 14.788732394366196,
+          "percentile": 14.18918918918919,
           "metricPercentiles": {
-            "overall": 14.788732394366196
+            "overall": 14.18918918918919
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 61,
+          "sourceSize": 74,
+          "rankInSource": 64,
           "runId": "https://arena.ai/leaderboard/code/webdev:Gemini 3.1 Pro Preview",
           "cost": {
-            "usd": 0.5032292,
+            "usd": 0.5027366,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -5760,11 +5756,11 @@
           "rankInSource": 19,
           "runId": "https://arena.ai/leaderboard/chat/text:Gemini 3.1 Pro Preview",
           "cost": {
-            "usd": 0.037013,
+            "usd": 0.036984,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -5854,7 +5850,7 @@
       "name": "Gemini 3.5 Flash",
       "vendor": "Google",
       "openWeights": false,
-      "overall": 42.91998987988484,
+      "overall": 42.71300472571659,
       "rank": null,
       "coverage": {
         "used": 4,
@@ -5905,20 +5901,20 @@
           "modelId": "gemini-3-5-flash",
           "score": 1507,
           "metrics": {},
-          "percentile": 20.422535211267608,
+          "percentile": 19.594594594594593,
           "metricPercentiles": {
-            "overall": 20.422535211267608
+            "overall": 19.594594594594593
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 57,
+          "sourceSize": 74,
+          "rankInSource": 60,
           "runId": "https://arena.ai/leaderboard/code/webdev:gemini-3.5-flash",
           "cost": {
-            "usd": 0.9522291,
+            "usd": 0.95201475,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -5961,11 +5957,11 @@
           "rankInSource": 29,
           "runId": "https://arena.ai/leaderboard/chat/text:Gemini 3.5 Flash (High)",
           "cost": {
-            "usd": 0.03149325,
+            "usd": 0.031485,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -6008,7 +6004,7 @@
       "name": "Gemini 3.7 Flash",
       "vendor": "Google",
       "openWeights": false,
-      "overall": 46.55983816851566,
+      "overall": 46.77158160209008,
       "rank": null,
       "coverage": {
         "used": 4,
@@ -6028,8 +6024,8 @@
           ]
         },
         "coding": {
-          "score": 31.8158953722334,
-          "rank": 45,
+          "score": 32.23938223938224,
+          "rank": 47,
           "sources": 2,
           "sourceIds": [
             "terminal-bench-4",
@@ -6060,21 +6056,21 @@
           "modelId": "gemini-3-7-flash",
           "score": 1589,
           "metrics": {},
-          "percentile": 45.774647887323944,
+          "percentile": 46.62162162162162,
           "metricPercentiles": {
-            "overall": 45.774647887323944
+            "overall": 46.62162162162162
           },
           "variant": "High",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 39,
+          "sourceSize": 74,
+          "rankInSource": 40,
           "runId": "https://arena.ai/leaderboard/code/webdev:Gemini 3.7 Flash (High)",
           "cost": {
-            "usd": 0.69903907,
+            "usd": 0.69995752,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -6117,11 +6113,11 @@
           "rankInSource": 15,
           "runId": "https://arena.ai/leaderboard/chat/text:Gemini 3.7 Flash (High)",
           "cost": {
-            "usd": 0.01482492,
+            "usd": 0.01481464,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -6182,7 +6178,7 @@
       "vendor": "Google",
       "releaseDate": "2026-09-02",
       "openWeights": false,
-      "overall": 46.67113981337004,
+      "overall": 46.61523003034758,
       "rank": 28,
       "coverage": {
         "used": 8,
@@ -6204,8 +6200,8 @@
           ]
         },
         "coding": {
-          "score": 34.40504135926671,
-          "rank": 44,
+          "score": 34.29322179322179,
+          "rank": 46,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -6262,21 +6258,21 @@
           "modelId": "gemini-3-8-flash",
           "score": 1584,
           "metrics": {},
-          "percentile": 44.36619718309859,
+          "percentile": 43.91891891891892,
           "metricPercentiles": {
-            "overall": 44.36619718309859
+            "overall": 43.91891891891892
           },
           "variant": "High",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 40,
+          "sourceSize": 74,
+          "rankInSource": 43,
           "runId": "https://arena.ai/leaderboard/code/webdev:Gemini 3.8 Flash (High)",
           "cost": {
-            "usd": 0.65921966,
+            "usd": 0.6595221,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -6484,11 +6480,11 @@
           "rankInSource": 11,
           "runId": "https://arena.ai/leaderboard/chat/text:Gemini 3.8 Flash (High)",
           "cost": {
-            "usd": 0.01350975,
+            "usd": 0.013425,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -6562,7 +6558,7 @@
       "vendor": "Google",
       "releaseDate": "2025-12-19",
       "openWeights": false,
-      "overall": 15.228454033389578,
+      "overall": 15.439077441196082,
       "rank": 48,
       "coverage": {
         "used": 5,
@@ -6582,8 +6578,8 @@
           ]
         },
         "coding": {
-          "score": 7.548415492957746,
-          "rank": 60,
+          "score": 7.305743243243244,
+          "rank": 62,
           "sources": 2,
           "sourceIds": [
             "gso",
@@ -6614,13 +6610,13 @@
           "modelId": "gemini-3-flash",
           "score": 1440,
           "metrics": {},
-          "percentile": 11.971830985915492,
+          "percentile": 11.486486486486488,
           "metricPercentiles": {
-            "overall": 11.971830985915492
+            "overall": 11.486486486486488
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 63,
+          "sourceSize": 74,
+          "rankInSource": 66,
           "runId": "https://arena.ai/leaderboard/code/webdev:Gemini 3 Flash",
           "costUnavailableReason": "The source does not report a numeric median task cost for this run."
         },
@@ -6665,13 +6661,13 @@
           "modelId": "gemini-3-flash",
           "score": 1473,
           "metrics": {},
-          "percentile": 40.76923076923077,
+          "percentile": 42.30769230769231,
           "metricPercentiles": {
-            "overall": 40.76923076923077
+            "overall": 42.30769230769231
           },
           "url": "https://arena.ai/leaderboard/chat/text",
           "sourceSize": 65,
-          "rankInSource": 40,
+          "rankInSource": 39,
           "runId": "https://arena.ai/leaderboard/chat/text:Gemini 3 Flash",
           "costUnavailableReason": "The source does not report a numeric median task cost for this run."
         },
@@ -6709,7 +6705,7 @@
       "name": "Gemini 3 Pro",
       "vendor": "Google",
       "openWeights": false,
-      "overall": 33.875130412102244,
+      "overall": 33.76664164164164,
       "rank": 40,
       "coverage": {
         "used": 5,
@@ -6730,8 +6726,8 @@
           ]
         },
         "coding": {
-          "score": 14.502640845070422,
-          "rank": 58,
+          "score": 14.23141891891892,
+          "rank": 60,
           "sources": 2,
           "sourceIds": [
             "gso",
@@ -6762,13 +6758,13 @@
           "modelId": "gemini-3-pro",
           "score": 1441,
           "metrics": {},
-          "percentile": 13.380281690140844,
+          "percentile": 12.837837837837837,
           "metricPercentiles": {
-            "overall": 13.380281690140844
+            "overall": 12.837837837837837
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 62,
+          "sourceSize": 74,
+          "rankInSource": 65,
           "runId": "https://arena.ai/leaderboard/code/webdev:Gemini 3 Pro",
           "costUnavailableReason": "The source does not report a numeric median task cost for this run."
         },
@@ -6854,7 +6850,7 @@
       "vendor": "Google",
       "releaseDate": "2026-09-30",
       "openWeights": false,
-      "overall": 81.02863480501857,
+      "overall": 81.05824187687915,
       "rank": 9,
       "coverage": {
         "used": 9,
@@ -6875,7 +6871,7 @@
           ]
         },
         "coding": {
-          "score": 77.08413881984718,
+          "score": 77.13743154919625,
           "rank": 9,
           "sources": 5,
           "sourceIds": [
@@ -6933,23 +6929,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Gemini 4 Argon (High)",
           "modelId": "gemini-4-argon",
-          "score": 1682,
+          "score": 1681,
           "metrics": {},
-          "percentile": 76.76056338028168,
+          "percentile": 77.02702702702703,
           "metricPercentiles": {
-            "overall": 76.76056338028168
+            "overall": 77.02702702702703
           },
           "variant": "High",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
+          "sourceSize": 74,
           "rankInSource": 17,
           "runId": "https://arena.ai/leaderboard/code/webdev:Gemini 4 Argon (High)",
           "cost": {
-            "usd": 1.1493959,
+            "usd": 1.191119,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -7176,11 +7172,11 @@
           "rankInSource": 2,
           "runId": "https://arena.ai/leaderboard/chat/text:Gemini 4 Argon (High)",
           "cost": {
-            "usd": 0.034301,
+            "usd": 0.037043,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -7268,7 +7264,7 @@
       "vendor": "Google",
       "releaseDate": "2026-10-28",
       "openWeights": false,
-      "overall": 89.99730806859043,
+      "overall": 89.54323226240194,
       "rank": 3,
       "coverage": {
         "used": 7,
@@ -7290,7 +7286,7 @@
           ]
         },
         "coding": {
-          "score": 92.26437053694718,
+          "score": 91.20486032250739,
           "rank": 3,
           "sources": 3,
           "sourceIds": [
@@ -7362,23 +7358,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Gemini 4 Carbon (High)",
           "modelId": "gemini-4-carbon",
-          "score": 1769,
+          "score": 1759,
           "metrics": {},
-          "percentile": 95.07042253521126,
+          "percentile": 91.8918918918919,
           "metricPercentiles": {
-            "overall": 95.07042253521126
+            "overall": 91.8918918918919
           },
           "variant": "High",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 4,
+          "sourceSize": 74,
+          "rankInSource": 6,
           "runId": "https://arena.ai/leaderboard/code/webdev:Gemini 4 Carbon (High)",
           "cost": {
-            "usd": 1.6103842,
+            "usd": 3.0772662,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -7605,11 +7601,11 @@
           "rankInSource": 1,
           "runId": "https://arena.ai/leaderboard/chat/text:Gemini 4 Carbon (High)",
           "cost": {
-            "usd": 0.0485469,
+            "usd": 0.093196,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -7634,7 +7630,7 @@
       "vendor": "Google",
       "releaseDate": "2026-11-12",
       "openWeights": false,
-      "overall": 77.37268838036955,
+      "overall": 77.49164536552372,
       "rank": 10,
       "coverage": {
         "used": 6,
@@ -7656,7 +7652,7 @@
           ]
         },
         "coding": {
-          "score": 72.58617061848214,
+          "score": 72.82408458879047,
           "rank": 13,
           "sources": 3,
           "sourceIds": [
@@ -7709,21 +7705,21 @@
           "modelId": "gemini-4-hydrogen",
           "score": 1701,
           "metrics": {},
-          "percentile": 82.3943661971831,
+          "percentile": 83.1081081081081,
           "metricPercentiles": {
-            "overall": 82.3943661971831
+            "overall": 83.1081081081081
           },
           "variant": "xHigh",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
+          "sourceSize": 74,
           "rankInSource": 13,
           "runId": "https://arena.ai/leaderboard/code/webdev:Gemini 4 Hydrogen (xHigh)",
           "cost": {
-            "usd": 1.35192225,
+            "usd": 1.21231281,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -7950,11 +7946,11 @@
           "rankInSource": 14,
           "runId": "https://arena.ai/leaderboard/chat/text:Gemini 4 Hydrogen (xHigh)",
           "cost": {
-            "usd": 0.052959,
+            "usd": 0.0523935,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -7980,7 +7976,7 @@
       "vendor": "Google",
       "releaseDate": "2026-11-18",
       "openWeights": false,
-      "overall": 94.40201828262997,
+      "overall": 94.10700495944764,
       "rank": 1,
       "coverage": {
         "used": 6,
@@ -8002,8 +7998,8 @@
           ]
         },
         "coding": {
-          "score": 94.52597940584685,
-          "rank": 1,
+          "score": 93.93595275948218,
+          "rank": 2,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -8053,23 +8049,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Gemini 4 Neon (xHigh)",
           "modelId": "gemini-4-neon",
-          "score": 1765,
+          "score": 1759,
           "metrics": {},
-          "percentile": 93.66197183098592,
+          "percentile": 91.8918918918919,
           "metricPercentiles": {
-            "overall": 93.66197183098592
+            "overall": 91.8918918918919
           },
           "variant": "xHigh",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 5,
+          "sourceSize": 74,
+          "rankInSource": 7,
           "runId": "https://arena.ai/leaderboard/code/webdev:Gemini 4 Neon (xHigh)",
           "cost": {
-            "usd": 2.583345,
+            "usd": 2.4582606,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -8296,11 +8292,11 @@
           "rankInSource": 3,
           "runId": "https://arena.ai/leaderboard/chat/text:Gemini 4 Neon (xHigh)",
           "cost": {
-            "usd": 0.0828705,
+            "usd": 0.083478,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -8325,7 +8321,7 @@
       "name": "Gemma 4 31B",
       "vendor": "Google",
       "openWeights": true,
-      "overall": 8.53694818483551,
+      "overall": 8.508398508398509,
       "rank": null,
       "coverage": {
         "used": 3,
@@ -8338,7 +8334,7 @@
       "categories": {
         "general": {
           "score": 11.74908424908425,
-          "rank": 46,
+          "rank": 47,
           "sources": 2,
           "sourceIds": [
             "livebench",
@@ -8346,8 +8342,8 @@
           ]
         },
         "coding": {
-          "score": 1.6515761234071094,
-          "rank": 66,
+          "score": 1.608751608751609,
+          "rank": 68,
           "sources": 2,
           "sourceIds": [
             "livebench",
@@ -8378,20 +8374,20 @@
           "modelId": "gemma-4-31b",
           "score": 1371,
           "metrics": {},
-          "percentile": 2.112676056338028,
+          "percentile": 2.027027027027027,
           "metricPercentiles": {
-            "overall": 2.112676056338028
+            "overall": 2.027027027027027
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 70,
+          "sourceSize": 74,
+          "rankInSource": 73,
           "runId": "https://arena.ai/leaderboard/code/webdev:Gemma 4 31B",
           "cost": {
-            "usd": 0.00754241,
+            "usd": 0.00753332,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -8585,7 +8581,7 @@
       "name": "GLM-5.2",
       "vendor": "Z.ai",
       "openWeights": true,
-      "overall": 38.87575146235784,
+      "overall": 38.870041527070434,
       "rank": 35,
       "coverage": {
         "used": 5,
@@ -8635,23 +8631,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "GLM-5.2 (Max)",
           "modelId": "glm-5-2",
-          "score": 1607,
+          "score": 1608,
           "metrics": {},
-          "percentile": 50.70422535211267,
+          "percentile": 50.67567567567568,
           "metricPercentiles": {
-            "overall": 50.70422535211267
+            "overall": 50.67567567567568
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 36,
+          "sourceSize": 74,
+          "rankInSource": 37,
           "runId": "https://arena.ai/leaderboard/code/webdev:GLM-5.2 (Max)",
           "cost": {
-            "usd": 0.93563445,
+            "usd": 0.93393012,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -8694,11 +8690,11 @@
           "rankInSource": 33,
           "runId": "https://arena.ai/leaderboard/chat/text:GLM-5.2 (Max)",
           "cost": {
-            "usd": 0.01593654,
+            "usd": 0.01592951,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -8759,7 +8755,7 @@
       "vendor": "Z.ai",
       "releaseDate": "2026-08-18",
       "openWeights": true,
-      "overall": 56.99213987548515,
+      "overall": 56.82242790999854,
       "rank": 21,
       "coverage": {
         "used": 6,
@@ -8779,8 +8775,8 @@
           ]
         },
         "coding": {
-          "score": 56.785155376704665,
-          "rank": 24,
+          "score": 56.44573144573144,
+          "rank": 25,
           "sources": 3,
           "sourceIds": [
             "swebench-pro-v2",
@@ -8813,21 +8809,21 @@
           "modelId": "glm-5-3",
           "score": 1623,
           "metrics": {},
-          "percentile": 58.45070422535211,
+          "percentile": 57.432432432432435,
           "metricPercentiles": {
-            "overall": 58.45070422535211
+            "overall": 57.432432432432435
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 30,
+          "sourceSize": 74,
+          "rankInSource": 32,
           "runId": "https://arena.ai/leaderboard/code/webdev:GLM-5.3 (Max)",
           "cost": {
-            "usd": 1.40277948,
+            "usd": 1.41749012,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -8965,8 +8961,8 @@
       "vendor": "Z.ai",
       "releaseDate": "2026-08-26",
       "openWeights": true,
-      "overall": 40.558289327446644,
-      "rank": 33,
+      "overall": 40.53544958629704,
+      "rank": 32,
       "coverage": {
         "used": 5,
         "total": 13,
@@ -8986,8 +8982,8 @@
           ]
         },
         "coding": {
-          "score": 47.764363961547055,
-          "rank": 30,
+          "score": 47.72629772629773,
+          "rank": 31,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -9019,22 +9015,22 @@
           "sourceId": "code-arena-webdev",
           "rawName": "GLM-5.3-Flash",
           "modelId": "glm-5-3-flash",
-          "score": 1611,
+          "score": 1613,
           "metrics": {},
-          "percentile": 52.816901408450704,
+          "percentile": 52.702702702702695,
           "metricPercentiles": {
-            "overall": 52.816901408450704
+            "overall": 52.702702702702695
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 34,
+          "sourceSize": 74,
+          "rankInSource": 36,
           "runId": "https://arena.ai/leaderboard/code/webdev:GLM-5.3-Flash",
           "cost": {
-            "usd": 0.15480587,
+            "usd": 0.15585287,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -9226,11 +9222,11 @@
           "rankInSource": 30,
           "runId": "https://arena.ai/leaderboard/chat/text:GLM-5.3-Flash",
           "cost": {
-            "usd": 0.0032509,
+            "usd": 0.00317985,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -9290,13 +9286,13 @@
       "vendor": "Z.ai",
       "releaseDate": "2026-12-02",
       "openWeights": false,
-      "overall": 44.73769168684424,
+      "overall": 53.485701197565604,
       "rank": null,
       "coverage": {
-        "used": 3,
+        "used": 4,
         "total": 13,
         "general": 2,
-        "coding": 1,
+        "coding": 2,
         "agentic": 1,
         "reasoning": 3
       },
@@ -9311,11 +9307,12 @@
           ]
         },
         "coding": {
-          "score": null,
-          "rank": null,
-          "sources": 1,
+          "score": 60.6981981981982,
+          "rank": 22,
+          "sources": 2,
           "sourceIds": [
-            "livebench"
+            "livebench",
+            "code-arena-webdev"
           ]
         },
         "agentic": {
@@ -9354,6 +9351,34 @@
           "rankInSource": 15,
           "runId": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
           "costUnavailableReason": "Task-cost methodology not verified for Intelligence Index v5.0.2."
+        },
+        {
+          "sourceId": "code-arena-webdev",
+          "rawName": "GLM-5.4 (Max)",
+          "modelId": "glm-5-4",
+          "score": 1691,
+          "metrics": {},
+          "percentile": 79.72972972972973,
+          "metricPercentiles": {
+            "overall": 79.72972972972973
+          },
+          "variant": "Max",
+          "url": "https://arena.ai/leaderboard/code/webdev",
+          "sourceSize": 74,
+          "rankInSource": 15,
+          "runId": "https://arena.ai/leaderboard/code/webdev:GLM-5.4 (Max)",
+          "cost": {
+            "usd": 1.43403664,
+            "upperBound": false,
+            "statistic": "median",
+            "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
+            "scope": "Arena · Cost/Task (P50)",
+            "currency": "USD",
+            "unit": "task",
+            "method": "reported",
+            "complete": true
+          }
         },
         {
           "sourceId": "frontiermath",
@@ -9532,7 +9557,6 @@
         "hle",
         "gso",
         "arc-agi-3",
-        "code-arena-webdev",
         "mcp-atlas",
         "cursorbench",
         "tau3-banking"
@@ -9545,7 +9569,7 @@
       "vendor": "OpenAI",
       "releaseDate": "2025-12-11",
       "openWeights": false,
-      "overall": 26.097284985716524,
+      "overall": 26.04426415804781,
       "rank": 44,
       "coverage": {
         "used": 7,
@@ -9558,7 +9582,7 @@
       "categories": {
         "general": {
           "score": 33.33333333333333,
-          "rank": 35,
+          "rank": 36,
           "sources": 2,
           "sourceIds": [
             "lmarena-text",
@@ -9566,8 +9590,8 @@
           ]
         },
         "coding": {
-          "score": 21.764964788732396,
-          "rank": 55,
+          "score": 21.57939189189189,
+          "rank": 57,
           "sources": 2,
           "sourceIds": [
             "gso",
@@ -9600,13 +9624,13 @@
           "modelId": "gpt-5-2",
           "score": 1419,
           "metrics": {},
-          "percentile": 9.15492957746479,
+          "percentile": 8.783783783783784,
           "metricPercentiles": {
-            "overall": 9.15492957746479
+            "overall": 8.783783783783784
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 65,
+          "sourceSize": 74,
+          "rankInSource": 68,
           "runId": "https://arena.ai/leaderboard/code/webdev:GPT-5.2",
           "costUnavailableReason": "The source does not report a numeric median task cost for this run."
         },
@@ -9676,11 +9700,11 @@
           "rankInSource": 32,
           "runId": "https://arena.ai/leaderboard/chat/text:GPT-5.2 Chat (20260210)",
           "cost": {
-            "usd": 0.0152285,
+            "usd": 0.01523987,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -9740,7 +9764,7 @@
       "vendor": "OpenAI",
       "releaseDate": "2026-03-05",
       "openWeights": false,
-      "overall": 36.31131065514355,
+      "overall": 36.22923033538717,
       "rank": 37,
       "coverage": {
         "used": 8,
@@ -9761,8 +9785,8 @@
           ]
         },
         "coding": {
-          "score": 28.411091549295776,
-          "rank": 47,
+          "score": 28.08277027027027,
+          "rank": 49,
           "sources": 2,
           "sourceIds": [
             "gso",
@@ -9815,14 +9839,14 @@
           "modelId": "gpt-5-4",
           "score": 1462,
           "metrics": {},
-          "percentile": 16.19718309859155,
+          "percentile": 15.54054054054054,
           "metricPercentiles": {
-            "overall": 16.19718309859155
+            "overall": 15.54054054054054
           },
           "harness": "High, Codex Harness",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 60,
+          "sourceSize": 74,
+          "rankInSource": 63,
           "runId": "https://arena.ai/leaderboard/code/webdev:GPT-5.4 (High, Codex Harness)",
           "costUnavailableReason": "The source does not report a numeric median task cost for this run."
         },
@@ -9894,11 +9918,11 @@
           "rankInSource": 34,
           "runId": "https://arena.ai/leaderboard/chat/text:GPT-5.4 (High)",
           "cost": {
-            "usd": 0.051025,
+            "usd": 0.05101375,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -10055,7 +10079,7 @@
       "vendor": "OpenAI",
       "releaseDate": "2026-04-23",
       "openWeights": false,
-      "overall": 47.36533818915223,
+      "overall": 47.23890390778838,
       "rank": 27,
       "coverage": {
         "used": 7,
@@ -10075,8 +10099,8 @@
           ]
         },
         "coding": {
-          "score": 37.47799295774648,
-          "rank": 42,
+          "score": 37.035472972972975,
+          "rank": 45,
           "sources": 2,
           "sourceIds": [
             "gso",
@@ -10126,23 +10150,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "GPT-5.5 (xHigh, Codex Harness)",
           "modelId": "gpt-5-5",
-          "score": 1513,
+          "score": 1512,
           "metrics": {},
-          "percentile": 21.830985915492956,
+          "percentile": 20.945945945945947,
           "metricPercentiles": {
-            "overall": 21.830985915492956
+            "overall": 20.945945945945947
           },
           "harness": "xHigh, Codex Harness",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 56,
+          "sourceSize": 74,
+          "rankInSource": 59,
           "runId": "https://arena.ai/leaderboard/code/webdev:GPT-5.5 (xHigh, Codex Harness)",
           "cost": {
-            "usd": 1.450028,
+            "usd": 1.4492925,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -10202,11 +10226,11 @@
           "rankInSource": 27,
           "runId": "https://arena.ai/leaderboard/chat/text:GPT-5.5 (High)",
           "cost": {
-            "usd": 0.090455,
+            "usd": 0.090475,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -10265,7 +10289,7 @@
       "name": "GPT-5.6 Luna",
       "vendor": "OpenAI",
       "openWeights": false,
-      "overall": 30.66252932491699,
+      "overall": 30.60923659556792,
       "rank": 42,
       "coverage": {
         "used": 5,
@@ -10285,8 +10309,8 @@
           ]
         },
         "coding": {
-          "score": 27.69114688128773,
-          "rank": 48,
+          "score": 27.55791505791506,
+          "rank": 50,
           "sources": 2,
           "sourceIds": [
             "terminal-bench-4",
@@ -10335,23 +10359,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "GPT-5.6 Luna (xHigh, Codex Harness)",
           "modelId": "gpt-5-6-luna",
-          "score": 1519,
+          "score": 1520,
           "metrics": {},
-          "percentile": 23.239436619718308,
+          "percentile": 22.972972972972975,
           "metricPercentiles": {
-            "overall": 23.239436619718308
+            "overall": 22.972972972972975
           },
           "harness": "xHigh, Codex Harness",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 55,
+          "sourceSize": 74,
+          "rankInSource": 58,
           "runId": "https://arena.ai/leaderboard/code/webdev:GPT-5.6 Luna (xHigh, Codex Harness)",
           "cost": {
             "usd": 0.08033785,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -10394,11 +10418,11 @@
           "rankInSource": 50,
           "runId": "https://arena.ai/leaderboard/chat/text:GPT-5.6 Luna (xHigh)",
           "cost": {
-            "usd": 0.0060908,
+            "usd": 0.0060956,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -10458,7 +10482,7 @@
       "vendor": "OpenAI",
       "releaseDate": "2026-07-09",
       "openWeights": false,
-      "overall": 57.415542031950665,
+      "overall": 57.46597979365604,
       "rank": 20,
       "coverage": {
         "used": 10,
@@ -10478,8 +10502,8 @@
           ]
         },
         "coding": {
-          "score": 47.12366519377704,
-          "rank": 31,
+          "score": 47.22454071718778,
+          "rank": 32,
           "sources": 5,
           "sourceIds": [
             "swebench-pro-v2",
@@ -10536,21 +10560,21 @@
           "modelId": "gpt-5-6-sol",
           "score": 1616,
           "metrics": {},
-          "percentile": 54.22535211267606,
+          "percentile": 54.729729729729726,
           "metricPercentiles": {
-            "overall": 54.22535211267606
+            "overall": 54.729729729729726
           },
           "harness": "xHigh, Codex Harness",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 33,
+          "sourceSize": 74,
+          "rankInSource": 34,
           "runId": "https://arena.ai/leaderboard/code/webdev:GPT-5.6 Sol (xHigh, Codex Harness)",
           "cost": {
-            "usd": 1.4740222,
+            "usd": 1.8763175,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -10644,11 +10668,11 @@
           "rankInSource": 21,
           "runId": "https://arena.ai/leaderboard/chat/text:GPT-5.6 Sol (xHigh)",
           "cost": {
-            "usd": 0.073485,
+            "usd": 0.0734355,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -10753,7 +10777,7 @@
       "name": "GPT-5.6 Terra",
       "vendor": "OpenAI",
       "openWeights": false,
-      "overall": 45.19513488423174,
+      "overall": 44.955861405521645,
       "rank": 29,
       "coverage": {
         "used": 7,
@@ -10774,8 +10798,8 @@
           ]
         },
         "coding": {
-          "score": 49.31673373574782,
-          "rank": 29,
+          "score": 48.89800514800515,
+          "rank": 30,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -10830,21 +10854,21 @@
           "modelId": "gpt-5-6-terra",
           "score": 1520,
           "metrics": {},
-          "percentile": 24.647887323943664,
+          "percentile": 22.972972972972975,
           "metricPercentiles": {
-            "overall": 24.647887323943664
+            "overall": 22.972972972972975
           },
           "harness": "xHigh, Codex Harness",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 54,
+          "sourceSize": 74,
+          "rankInSource": 57,
           "runId": "https://arena.ai/leaderboard/code/webdev:GPT-5.6 Terra (xHigh, Codex Harness)",
           "cost": {
-            "usd": 0.56138035,
+            "usd": 0.5613113,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -11037,11 +11061,11 @@
           "rankInSource": 41,
           "runId": "https://arena.ai/leaderboard/chat/text:GPT-5.6 Terra (xHigh)",
           "cost": {
-            "usd": 0.0342875,
+            "usd": 0.034135,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -11116,7 +11140,7 @@
       "vendor": "OpenAI",
       "releaseDate": "2026-09-29",
       "openWeights": false,
-      "overall": 74.91838639959506,
+      "overall": 74.9958783784955,
       "rank": 12,
       "coverage": {
         "used": 7,
@@ -11137,7 +11161,7 @@
           ]
         },
         "coding": {
-          "score": 68.45114806485975,
+          "score": 68.5867590279355,
           "rank": 18,
           "sources": 4,
           "sourceIds": [
@@ -11193,23 +11217,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "GPT-6.1 Sol (Max)",
           "modelId": "gpt-6-1-sol",
-          "score": 1745,
+          "score": 1747,
           "metrics": {},
-          "percentile": 86.61971830985915,
+          "percentile": 87.16216216216216,
           "metricPercentiles": {
-            "overall": 86.61971830985915
+            "overall": 87.16216216216216
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
+          "sourceSize": 74,
           "rankInSource": 10,
           "runId": "https://arena.ai/leaderboard/code/webdev:GPT-6.1 Sol (Max)",
           "cost": {
-            "usd": 1.8321918,
+            "usd": 1.8129644,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -11436,11 +11460,11 @@
           "rankInSource": 24,
           "runId": "https://arena.ai/leaderboard/chat/text:GPT-6.1 Sol (Max)",
           "cost": {
-            "usd": 0.0421,
+            "usd": 0.041957,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -11498,7 +11522,7 @@
       "vendor": "OpenAI",
       "releaseDate": "2026-10-26",
       "openWeights": false,
-      "overall": 70.04150125812303,
+      "overall": 70.17314350244133,
       "rank": 15,
       "coverage": {
         "used": 7,
@@ -11510,8 +11534,8 @@
       },
       "categories": {
         "general": {
-          "score": 64.55433455433455,
-          "rank": 19,
+          "score": 64.81074481074481,
+          "rank": 18,
           "sources": 3,
           "sourceIds": [
             "artificial-analysis",
@@ -11520,8 +11544,8 @@
           ]
         },
         "coding": {
-          "score": 74.65627095908786,
-          "rank": 11,
+          "score": 74.6943371943372,
+          "rank": 12,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -11573,23 +11597,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "GPT-6.1 Terra (Max)",
           "modelId": "gpt-6-1-terra",
-          "score": 1686,
+          "score": 1691,
           "metrics": {},
-          "percentile": 79.5774647887324,
+          "percentile": 79.72972972972973,
           "metricPercentiles": {
-            "overall": 79.5774647887324
+            "overall": 79.72972972972973
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 15,
+          "sourceSize": 74,
+          "rankInSource": 16,
           "runId": "https://arena.ai/leaderboard/code/webdev:GPT-6.1 Terra (Max)",
           "cost": {
-            "usd": 0.69709545,
+            "usd": 0.71217975,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -11806,21 +11830,21 @@
           "modelId": "gpt-6-1-terra",
           "score": 1474,
           "metrics": {},
-          "percentile": 44.61538461538462,
+          "percentile": 45.38461538461539,
           "metricPercentiles": {
-            "overall": 44.61538461538462
+            "overall": 45.38461538461539
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/chat/text",
           "sourceSize": 65,
-          "rankInSource": 37,
+          "rankInSource": 36,
           "runId": "https://arena.ai/leaderboard/chat/text:GPT-6.1 Terra (Max)",
           "cost": {
-            "usd": 0.039955,
+            "usd": 0.039298,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -11878,7 +11902,7 @@
       "vendor": "OpenAI",
       "releaseDate": "2026-11-17",
       "openWeights": false,
-      "overall": 85.54720599564003,
+      "overall": 86.17937740245931,
       "rank": 7,
       "coverage": {
         "used": 7,
@@ -11900,8 +11924,8 @@
           ]
         },
         "coding": {
-          "score": 93.6103549400981,
-          "rank": 2,
+          "score": 95.08542155600979,
+          "rank": 1,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -11972,23 +11996,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "GPT-6.2 Astra (Max)",
           "modelId": "gpt-6-2-astra",
-          "score": 1761,
+          "score": 1771,
           "metrics": {},
-          "percentile": 90.84507042253522,
+          "percentile": 95.27027027027027,
           "metricPercentiles": {
-            "overall": 90.84507042253522
+            "overall": 95.27027027027027
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 7,
+          "sourceSize": 74,
+          "rankInSource": 4,
           "runId": "https://arena.ai/leaderboard/code/webdev:GPT-6.2 Astra (Max)",
           "cost": {
-            "usd": 5.543817,
+            "usd": 5.4602228,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -12215,11 +12239,11 @@
           "rankInSource": 42,
           "runId": "https://arena.ai/leaderboard/chat/text:GPT-6.2 Astra (Max)",
           "cost": {
-            "usd": 0.136728,
+            "usd": 0.136408,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -12244,7 +12268,7 @@
       "vendor": "OpenAI",
       "releaseDate": "2026-11-17",
       "openWeights": false,
-      "overall": 75.2668008199046,
+      "overall": 75.3279786979839,
       "rank": 11,
       "coverage": {
         "used": 7,
@@ -12257,7 +12281,7 @@
       "categories": {
         "general": {
           "score": 64.57875457875458,
-          "rank": 18,
+          "rank": 19,
           "sources": 3,
           "sourceIds": [
             "artificial-analysis",
@@ -12266,8 +12290,8 @@
           ]
         },
         "coding": {
-          "score": 74.6067910732368,
-          "rank": 12,
+          "score": 74.74953945542181,
+          "rank": 11,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -12338,23 +12362,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "GPT-6.2 Sol (Max)",
           "modelId": "gpt-6-2-sol",
-          "score": 1755,
+          "score": 1752,
           "metrics": {},
-          "percentile": 89.43661971830986,
+          "percentile": 89.86486486486487,
           "metricPercentiles": {
-            "overall": 89.43661971830986
+            "overall": 89.86486486486487
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
+          "sourceSize": 74,
           "rankInSource": 8,
           "runId": "https://arena.ai/leaderboard/code/webdev:GPT-6.2 Sol (Max)",
           "cost": {
-            "usd": 1.5009556,
+            "usd": 1.48419245,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -12581,11 +12605,11 @@
           "rankInSource": 44,
           "runId": "https://arena.ai/leaderboard/chat/text:GPT-6.2 Sol (Max)",
           "cost": {
-            "usd": 0.036752,
+            "usd": 0.037562,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -12610,7 +12634,7 @@
       "vendor": "OpenAI",
       "releaseDate": "2026-09-03",
       "openWeights": false,
-      "overall": 86.80414250312981,
+      "overall": 86.98918670225852,
       "rank": 6,
       "coverage": {
         "used": 9,
@@ -12632,7 +12656,7 @@
           ]
         },
         "coding": {
-          "score": 87.60745025709815,
+          "score": 87.94052981552981,
           "rank": 5,
           "sources": 5,
           "sourceIds": [
@@ -12689,23 +12713,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "GPT-6 Astra (Max)",
           "modelId": "gpt-6-astra",
-          "score": 1764,
+          "score": 1763,
           "metrics": {},
-          "percentile": 92.25352112676056,
+          "percentile": 93.91891891891892,
           "metricPercentiles": {
-            "overall": 92.25352112676056
+            "overall": 93.91891891891892
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 6,
+          "sourceSize": 74,
+          "rankInSource": 5,
           "runId": "https://arena.ai/leaderboard/code/webdev:GPT-6 Astra (Max)",
           "cost": {
-            "usd": 9.530635,
+            "usd": 9.53077975,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -12930,11 +12954,11 @@
           "rankInSource": 31,
           "runId": "https://arena.ai/leaderboard/chat/text:GPT-6 Astra (Max)",
           "cost": {
-            "usd": 0.238077,
+            "usd": 0.23699,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -13007,7 +13031,7 @@
       "vendor": "OpenAI",
       "releaseDate": "2026-09-22",
       "openWeights": false,
-      "overall": 27.90267273840888,
+      "overall": 27.868175212714174,
       "rank": 43,
       "coverage": {
         "used": 8,
@@ -13020,7 +13044,7 @@
       "categories": {
         "general": {
           "score": 18.77899877899878,
-          "rank": 42,
+          "rank": 43,
           "sources": 3,
           "sourceIds": [
             "artificial-analysis",
@@ -13029,8 +13053,8 @@
           ]
         },
         "coding": {
-          "score": 26.246695861443172,
-          "rank": 51,
+          "score": 26.17770081005375,
+          "rank": 52,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -13103,23 +13127,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "GPT-6 Luna (Max)",
           "modelId": "gpt-6-luna",
-          "score": 1579,
+          "score": 1578,
           "metrics": {},
-          "percentile": 40.140845070422536,
+          "percentile": 39.86486486486486,
           "metricPercentiles": {
-            "overall": 40.140845070422536
+            "overall": 39.86486486486486
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 43,
+          "sourceSize": 74,
+          "rankInSource": 45,
           "runId": "https://arena.ai/leaderboard/code/webdev:GPT-6 Luna (Max)",
           "cost": {
-            "usd": 0.06385163,
+            "usd": 0.06412687,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -13346,11 +13370,11 @@
           "rankInSource": 56,
           "runId": "https://arena.ai/leaderboard/chat/text:GPT-6 Luna (Max)",
           "cost": {
-            "usd": 0.0028319,
+            "usd": 0.0028399,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -13406,7 +13430,7 @@
       "name": "GPT-6 Sol",
       "vendor": "OpenAI",
       "openWeights": false,
-      "overall": 65.26024383110146,
+      "overall": 65.1898212958902,
       "rank": 18,
       "coverage": {
         "used": 5,
@@ -13426,7 +13450,7 @@
           ]
         },
         "coding": {
-          "score": 76.36653252850437,
+          "score": 76.19047619047619,
           "rank": 10,
           "sources": 2,
           "sourceIds": [
@@ -13477,23 +13501,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "GPT-6 Sol (Max)",
           "modelId": "gpt-6-sol",
-          "score": 1675,
+          "score": 1674,
           "metrics": {},
-          "percentile": 75.35211267605634,
+          "percentile": 75,
           "metricPercentiles": {
-            "overall": 75.35211267605634
+            "overall": 75
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 18,
+          "sourceSize": 74,
+          "rankInSource": 19,
           "runId": "https://arena.ai/leaderboard/code/webdev:GPT-6 Sol (Max)",
           "cost": {
-            "usd": 1.8335115,
+            "usd": 1.8598604,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -13536,11 +13560,11 @@
           "rankInSource": 47,
           "runId": "https://arena.ai/leaderboard/chat/text:GPT-6 Sol (Max)",
           "cost": {
-            "usd": 0.034404,
+            "usd": 0.033774,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -13600,7 +13624,7 @@
       "vendor": "SpaceXAI",
       "releaseDate": "2026-03-05",
       "openWeights": false,
-      "overall": 15.690287157609408,
+      "overall": 15.654600062063157,
       "rank": null,
       "coverage": {
         "used": 4,
@@ -13668,23 +13692,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Grok 4.20 Beta (Reasoning, 0309)",
           "modelId": "grok-4-20-beta",
-          "score": 1376,
+          "score": 1377,
           "metrics": {},
-          "percentile": 3.5211267605633805,
+          "percentile": 3.3783783783783785,
           "metricPercentiles": {
-            "overall": 3.5211267605633805
+            "overall": 3.3783783783783785
           },
           "variant": "Reasoning, 0309",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 69,
+          "sourceSize": 74,
+          "rankInSource": 72,
           "runId": "https://arena.ai/leaderboard/code/webdev:Grok 4.20 Beta (Reasoning, 0309)",
           "cost": {
-            "usd": 0.18685765,
+            "usd": 0.18731675,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -13757,7 +13781,7 @@
       "name": "Grok 4.5",
       "vendor": "SpaceXAI",
       "openWeights": false,
-      "overall": 34.47864082253508,
+      "overall": 34.26451824925758,
       "rank": 39,
       "coverage": {
         "used": 6,
@@ -13777,8 +13801,8 @@
           ]
         },
         "coding": {
-          "score": 26.559356136820924,
-          "rank": 50,
+          "score": 25.916988416988417,
+          "rank": 53,
           "sources": 2,
           "sourceIds": [
             "terminal-bench-4",
@@ -13830,20 +13854,20 @@
           "modelId": "grok-4-5",
           "score": 1552,
           "metrics": {},
-          "percentile": 31.690140845070424,
+          "percentile": 30.405405405405407,
           "metricPercentiles": {
-            "overall": 31.690140845070424
+            "overall": 30.405405405405407
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 49,
+          "sourceSize": 74,
+          "rankInSource": 52,
           "runId": "https://arena.ai/leaderboard/code/webdev:Grok 4.5",
           "cost": {
-            "usd": 0.3510862,
+            "usd": 0.3517028,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -13885,11 +13909,11 @@
           "rankInSource": 43,
           "runId": "https://arena.ai/leaderboard/chat/text:Grok 4.5",
           "cost": {
-            "usd": 0.0076824,
+            "usd": 0.0076664,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -13966,7 +13990,7 @@
       "name": "Grok 4.6",
       "vendor": "SpaceXAI",
       "openWeights": false,
-      "overall": 35.6166550374897,
+      "overall": 35.68055193237251,
       "rank": 38,
       "coverage": {
         "used": 7,
@@ -13979,7 +14003,7 @@
       "categories": {
         "general": {
           "score": 31.913919413919416,
-          "rank": 37,
+          "rank": 38,
           "sources": 2,
           "sourceIds": [
             "livebench",
@@ -13987,8 +14011,8 @@
           ]
         },
         "coding": {
-          "score": 39.8888428610881,
-          "rank": 40,
+          "score": 40.00066242713302,
+          "rank": 42,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -14042,23 +14066,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Grok 4.6 (High)",
           "modelId": "grok-4-6",
-          "score": 1618,
+          "score": 1619,
           "metrics": {},
-          "percentile": 55.633802816901415,
+          "percentile": 56.08108108108109,
           "metricPercentiles": {
-            "overall": 55.633802816901415
+            "overall": 56.08108108108109
           },
           "variant": "High",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 32,
+          "sourceSize": 74,
+          "rankInSource": 33,
           "runId": "https://arena.ai/leaderboard/code/webdev:Grok 4.6 (High)",
           "cost": {
-            "usd": 1.5694648,
+            "usd": 1.569143,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -14285,11 +14309,11 @@
           "rankInSource": 48,
           "runId": "https://arena.ai/leaderboard/chat/text:Grok 4.6 (High)",
           "cost": {
-            "usd": 0.022193,
+            "usd": 0.02219,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -14347,7 +14371,7 @@
       "vendor": "SpaceXAI",
       "releaseDate": "2026-09-21",
       "openWeights": false,
-      "overall": 42.11565026720452,
+      "overall": 42.2976544544904,
       "rank": 31,
       "coverage": {
         "used": 8,
@@ -14360,7 +14384,7 @@
       "categories": {
         "general": {
           "score": 33.833943833943835,
-          "rank": 34,
+          "rank": 35,
           "sources": 3,
           "sourceIds": [
             "artificial-analysis",
@@ -14369,8 +14393,8 @@
           ]
         },
         "coding": {
-          "score": 49.98471219473706,
-          "rank": 28,
+          "score": 50.34872056930881,
+          "rank": 27,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -14443,23 +14467,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Grok 4.7 (xHigh)",
           "modelId": "grok-4-7",
-          "score": 1639,
+          "score": 1641,
           "metrics": {},
-          "percentile": 64.08450704225352,
+          "percentile": 65.54054054054053,
           "metricPercentiles": {
-            "overall": 64.08450704225352
+            "overall": 65.54054054054053
           },
           "variant": "xHigh",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
+          "sourceSize": 74,
           "rankInSource": 26,
           "runId": "https://arena.ai/leaderboard/code/webdev:Grok 4.7 (xHigh)",
           "cost": {
-            "usd": 3.7750126,
+            "usd": 3.807465,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -14686,11 +14710,11 @@
           "rankInSource": 54,
           "runId": "https://arena.ai/leaderboard/chat/text:Grok 4.7 (xHigh)",
           "cost": {
-            "usd": 0.016592,
+            "usd": 0.0165806,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -14746,7 +14770,7 @@
       "name": "Hy4",
       "vendor": "Tencent",
       "openWeights": true,
-      "overall": 54.357254638944774,
+      "overall": 54.78549978549978,
       "rank": null,
       "coverage": {
         "used": 3,
@@ -14766,7 +14790,7 @@
           ]
         },
         "coding": {
-          "score": 65.70254862508384,
+          "score": 66.34491634491634,
           "rank": 19,
           "sources": 2,
           "sourceIds": [
@@ -14812,22 +14836,22 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Hy4",
           "modelId": "hy4",
-          "score": 1650,
+          "score": 1657,
           "metrics": {},
-          "percentile": 68.30985915492957,
+          "percentile": 69.5945945945946,
           "metricPercentiles": {
-            "overall": 68.30985915492957
+            "overall": 69.5945945945946
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
+          "sourceSize": 74,
           "rankInSource": 23,
           "runId": "https://arena.ai/leaderboard/code/webdev:Hy4",
           "cost": {
-            "usd": 0.33595895,
+            "usd": 0.32167866,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -14888,7 +14912,7 @@
       "name": "Inkling",
       "vendor": "Thinking Machines",
       "releaseDate": "2026-07-15",
-      "overall": 10.578658960406324,
+      "overall": 10.539403155305449,
       "rank": 50,
       "coverage": {
         "used": 8,
@@ -14901,7 +14925,7 @@
       "categories": {
         "general": {
           "score": 9.478021978021978,
-          "rank": 47,
+          "rank": 48,
           "sources": 2,
           "sourceIds": [
             "livebench",
@@ -14909,8 +14933,8 @@
           ]
         },
         "coding": {
-          "score": 6.599318131008272,
-          "rank": 62,
+          "score": 6.520806520806521,
+          "rank": 64,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -14947,20 +14971,20 @@
           "modelId": "inkling",
           "score": 1414,
           "metrics": {},
-          "percentile": 7.746478873239436,
+          "percentile": 7.4324324324324325,
           "metricPercentiles": {
-            "overall": 7.746478873239436
+            "overall": 7.4324324324324325
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 66,
+          "sourceSize": 74,
+          "rankInSource": 69,
           "runId": "https://arena.ai/leaderboard/code/webdev:Inkling",
           "cost": {
-            "usd": 0.27763752,
+            "usd": 0.277577,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -15152,11 +15176,11 @@
           "rankInSource": 55,
           "runId": "https://arena.ai/leaderboard/chat/text:Inkling",
           "cost": {
-            "usd": 0.01923813,
+            "usd": 0.01919931,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -15263,7 +15287,7 @@
       "id": "inkling-2-mini",
       "name": "Inkling 2 Mini",
       "vendor": "Thinking Machines",
-      "overall": 14.523279398249556,
+      "overall": 14.159271023677803,
       "rank": null,
       "coverage": {
         "used": 4,
@@ -15276,7 +15300,7 @@
       "categories": {
         "general": {
           "score": 8.122710622710622,
-          "rank": 48,
+          "rank": 49,
           "sources": 2,
           "sourceIds": [
             "livebench",
@@ -15284,8 +15308,8 @@
           ]
         },
         "coding": {
-          "score": 24.505365526492287,
-          "rank": 52,
+          "score": 23.777348777348777,
+          "rank": 54,
           "sources": 2,
           "sourceIds": [
             "livebench",
@@ -15317,20 +15341,20 @@
           "modelId": "inkling-2-mini",
           "score": 1560,
           "metrics": {},
-          "percentile": 35.91549295774648,
+          "percentile": 34.45945945945946,
           "metricPercentiles": {
-            "overall": 35.91549295774648
+            "overall": 34.45945945945946
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 46,
+          "sourceSize": 74,
+          "rankInSource": 49,
           "runId": "https://arena.ai/leaderboard/code/webdev:Inkling 2 Mini",
           "cost": {
-            "usd": 0.14464006,
+            "usd": 0.12615812,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -15522,11 +15546,11 @@
           "rankInSource": 65,
           "runId": "https://arena.ai/leaderboard/chat/text:Inkling 2 Mini",
           "cost": {
-            "usd": 0.00088759,
+            "usd": 0.00078981,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -15554,7 +15578,7 @@
       "vendor": "Thinking Machines",
       "releaseDate": "2026-11-05",
       "openWeights": false,
-      "overall": 43.45458402997184,
+      "overall": 43.268331378930455,
       "rank": 30,
       "coverage": {
         "used": 7,
@@ -15567,7 +15591,7 @@
       "categories": {
         "general": {
           "score": 19.218559218559218,
-          "rank": 41,
+          "rank": 42,
           "sources": 3,
           "sourceIds": [
             "artificial-analysis",
@@ -15576,8 +15600,8 @@
           ]
         },
         "coding": {
-          "score": 58.86802295253,
-          "rank": 23,
+          "score": 58.433433433433436,
+          "rank": 24,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -15646,22 +15670,22 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Inkling 2 Small",
           "modelId": "inkling-2-small",
-          "score": 1642,
+          "score": 1640,
           "metrics": {},
-          "percentile": 65.49295774647888,
+          "percentile": 64.1891891891892,
           "metricPercentiles": {
-            "overall": 65.49295774647888
+            "overall": 64.1891891891892
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 25,
+          "sourceSize": 74,
+          "rankInSource": 27,
           "runId": "https://arena.ai/leaderboard/code/webdev:Inkling 2 Small",
           "cost": {
-            "usd": 0.31272966,
+            "usd": 0.31448354,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -15834,11 +15858,11 @@
           "rankInSource": 63,
           "runId": "https://arena.ai/leaderboard/chat/text:Inkling 2 Small",
           "cost": {
-            "usd": 0.00273559,
+            "usd": 0.00273874,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -15895,7 +15919,7 @@
       "name": "Inkling small",
       "vendor": "Thinking Machines",
       "releaseDate": "2026-07-15",
-      "overall": 14.784027065478483,
+      "overall": 14.732637647891883,
       "rank": 49,
       "coverage": {
         "used": 5,
@@ -15915,8 +15939,8 @@
           ]
         },
         "coding": {
-          "score": 6.145204560697518,
-          "rank": 63,
+          "score": 6.016731016731017,
+          "rank": 65,
           "sources": 2,
           "sourceIds": [
             "terminal-bench-4",
@@ -15946,22 +15970,22 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Inkling-Small",
           "modelId": "inkling-small",
-          "score": 1407,
+          "score": 1408,
           "metrics": {},
-          "percentile": 6.338028169014084,
+          "percentile": 6.081081081081082,
           "metricPercentiles": {
-            "overall": 6.338028169014084
+            "overall": 6.081081081081082
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 67,
+          "sourceSize": 74,
+          "rankInSource": 70,
           "runId": "https://arena.ai/leaderboard/code/webdev:Inkling-Small",
           "cost": {
-            "usd": 0.0924462,
+            "usd": 0.09258096,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -16003,11 +16027,11 @@
           "rankInSource": 64,
           "runId": "https://arena.ai/leaderboard/chat/text:Inkling-Small",
           "cost": {
-            "usd": 0.0084137,
+            "usd": 0.0084077,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -16160,7 +16184,7 @@
       "name": "Kimi K3",
       "vendor": "Moonshot",
       "openWeights": false,
-      "overall": 55.41296724683185,
+      "overall": 55.47482487911201,
       "rank": 22,
       "coverage": {
         "used": 8,
@@ -16181,7 +16205,7 @@
           ]
         },
         "coding": {
-          "score": 46.948356807511736,
+          "score": 47.072072072072075,
           "rank": 33,
           "sources": 4,
           "sourceIds": [
@@ -16217,23 +16241,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Kimi K3 (Max)",
           "modelId": "kimi-k3",
-          "score": 1658,
+          "score": 1660,
           "metrics": {},
-          "percentile": 71.12676056338029,
+          "percentile": 71.62162162162163,
           "metricPercentiles": {
-            "overall": 71.12676056338029
+            "overall": 71.62162162162163
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 21,
+          "sourceSize": 74,
+          "rankInSource": 22,
           "runId": "https://arena.ai/leaderboard/code/webdev:Kimi K3 (Max)",
           "cost": {
-            "usd": 1.75083332,
+            "usd": 1.7564748,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -16426,11 +16450,11 @@
           "rankInSource": 18,
           "runId": "https://arena.ai/leaderboard/chat/text:Kimi K3 (Max)",
           "cost": {
-            "usd": 0.058308,
+            "usd": 0.057987,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -16539,7 +16563,7 @@
       "vendor": "Moonshot",
       "releaseDate": "2026-10-23",
       "openWeights": false,
-      "overall": 68.38417364975017,
+      "overall": 68.1938424735035,
       "rank": 16,
       "coverage": {
         "used": 6,
@@ -16561,7 +16585,7 @@
           ]
         },
         "coding": {
-          "score": 64.9452269170579,
+          "score": 64.56456456456458,
           "rank": 20,
           "sources": 3,
           "sourceIds": [
@@ -16611,23 +16635,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Kimi K3.1 Pro (Max)",
           "modelId": "kimi-k3-1-pro",
-          "score": 1683,
+          "score": 1681,
           "metrics": {},
-          "percentile": 78.16901408450704,
+          "percentile": 77.02702702702703,
           "metricPercentiles": {
-            "overall": 78.16901408450704
+            "overall": 77.02702702702703
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 16,
+          "sourceSize": 74,
+          "rankInSource": 18,
           "runId": "https://arena.ai/leaderboard/code/webdev:Kimi K3.1 Pro (Max)",
           "cost": {
-            "usd": 0.8083322,
+            "usd": 1.106298,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -16820,11 +16844,11 @@
           "rankInSource": 23,
           "runId": "https://arena.ai/leaderboard/chat/text:Kimi K3.1 Pro (Max)",
           "cost": {
-            "usd": 0.03102445,
+            "usd": 0.0311,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -16964,7 +16988,7 @@
       "name": "MiMo V2.6 Flash",
       "vendor": "Xiaomi",
       "openWeights": true,
-      "overall": 36.42925931658326,
+      "overall": 36.483186483186486,
       "rank": null,
       "coverage": {
         "used": 3,
@@ -16984,8 +17008,8 @@
           ]
         },
         "coding": {
-          "score": 45.02850435949028,
-          "rank": 35,
+          "score": 45.10939510939511,
+          "rank": 36,
           "sources": 2,
           "sourceIds": [
             "terminal-bench-4",
@@ -17012,22 +17036,22 @@
           "sourceId": "code-arena-webdev",
           "rawName": "MiMo-V2.6-Flash",
           "modelId": "mimo-v2-6-flash",
-          "score": 1637,
+          "score": 1638,
           "metrics": {},
-          "percentile": 62.676056338028175,
+          "percentile": 62.83783783783784,
           "metricPercentiles": {
-            "overall": 62.676056338028175
+            "overall": 62.83783783783784
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 27,
+          "sourceSize": 74,
+          "rankInSource": 28,
           "runId": "https://arena.ai/leaderboard/code/webdev:MiMo-V2.6-Flash",
           "cost": {
-            "usd": 0.04643221,
+            "usd": 0.04673888,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -17050,11 +17074,11 @@
           "rankInSource": 53,
           "runId": "https://arena.ai/leaderboard/chat/text:MiMo-V2.6-Flash",
           "cost": {
-            "usd": 0.00074914,
+            "usd": 0.00073773,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -17116,7 +17140,7 @@
       "vendor": "Xiaomi",
       "releaseDate": "2026-09-21",
       "openWeights": true,
-      "overall": 52.580160449878754,
+      "overall": 53.01554301554301,
       "rank": null,
       "coverage": {
         "used": 4,
@@ -17137,8 +17161,8 @@
           ]
         },
         "coding": {
-          "score": 41.63313212608987,
-          "rank": 37,
+          "score": 42.21364221364221,
+          "rank": 39,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -17169,22 +17193,22 @@
           "sourceId": "code-arena-webdev",
           "rawName": "MiMo-V2.6-Pro",
           "modelId": "mimo-v2-6-pro",
-          "score": 1622,
+          "score": 1624,
           "metrics": {},
-          "percentile": 57.04225352112676,
+          "percentile": 58.78378378378378,
           "metricPercentiles": {
-            "overall": 57.04225352112676
+            "overall": 58.78378378378378
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
+          "sourceSize": 74,
           "rankInSource": 31,
           "runId": "https://arena.ai/leaderboard/code/webdev:MiMo-V2.6-Pro",
           "cost": {
-            "usd": 0.10119166,
+            "usd": 0.10163843,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -17357,11 +17381,11 @@
           "rankInSource": 26,
           "runId": "https://arena.ai/leaderboard/chat/text:MiMo-V2.6-Pro",
           "cost": {
-            "usd": 0.00350719,
+            "usd": 0.00351067,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -17420,7 +17444,7 @@
       "id": "minimax-m3",
       "name": "MiniMax M3",
       "vendor": "MiniMax",
-      "overall": 14.617018349412717,
+      "overall": 14.379104379104382,
       "rank": null,
       "coverage": {
         "used": 3,
@@ -17440,8 +17464,8 @@
           ]
         },
         "coding": {
-          "score": 16.54091213950369,
-          "rank": 56,
+          "score": 16.184041184041185,
+          "rank": 58,
           "sources": 2,
           "sourceIds": [
             "terminal-bench-4",
@@ -17470,20 +17494,20 @@
           "modelId": "minimax-m3",
           "score": 1484,
           "metrics": {},
-          "percentile": 17.6056338028169,
+          "percentile": 16.89189189189189,
           "metricPercentiles": {
-            "overall": 17.6056338028169
+            "overall": 16.89189189189189
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 59,
+          "sourceSize": 74,
+          "rankInSource": 62,
           "runId": "https://arena.ai/leaderboard/code/webdev:MiniMax-M3",
           "cost": {
-            "usd": 0.10832184,
+            "usd": 0.1086966,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -17506,11 +17530,11 @@
           "rankInSource": 58,
           "runId": "https://arena.ai/leaderboard/chat/text:MiniMax-M3",
           "cost": {
-            "usd": 0.00197093,
+            "usd": 0.00196608,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -17571,7 +17595,7 @@
       "name": "MiniMax M3.1 Flash",
       "vendor": "MiniMax",
       "releaseDate": "2026-10-19",
-      "overall": 43.155227662269915,
+      "overall": 43.47561847561847,
       "rank": null,
       "coverage": {
         "used": 3,
@@ -17591,8 +17615,8 @@
           ]
         },
         "coding": {
-          "score": 38.393322900365156,
-          "rank": 41,
+          "score": 38.713713713713716,
+          "rank": 43,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -17622,22 +17646,22 @@
           "sourceId": "code-arena-webdev",
           "rawName": "MiniMax-M3.1-Flash",
           "modelId": "minimax-m3-1-flash",
-          "score": 1582,
+          "score": 1584,
           "metrics": {},
-          "percentile": 42.95774647887324,
+          "percentile": 43.91891891891892,
           "metricPercentiles": {
-            "overall": 42.95774647887324
+            "overall": 43.91891891891892
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 41,
+          "sourceSize": 74,
+          "rankInSource": 42,
           "runId": "https://arena.ai/leaderboard/code/webdev:MiniMax-M3.1-Flash",
           "cost": {
-            "usd": 0.13871567,
+            "usd": 0.13860603,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -18067,7 +18091,7 @@
       "name": "Mistral Large 4",
       "vendor": "Mistral",
       "releaseDate": "2026-10-06",
-      "overall": 25.63334446779183,
+      "overall": 25.371639100452658,
       "rank": 45,
       "coverage": {
         "used": 6,
@@ -18080,7 +18104,7 @@
       "categories": {
         "general": {
           "score": 14.566544566544566,
-          "rank": 43,
+          "rank": 44,
           "sources": 3,
           "sourceIds": [
             "artificial-analysis",
@@ -18089,8 +18113,8 @@
           ]
         },
         "coding": {
-          "score": 52.593337804605405,
-          "rank": 25,
+          "score": 52.069927069927076,
+          "rank": 26,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -18140,22 +18164,22 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Mistral Large 4",
           "modelId": "mistral-large-4",
-          "score": 1572,
+          "score": 1570,
           "metrics": {},
-          "percentile": 38.732394366197184,
+          "percentile": 37.16216216216216,
           "metricPercentiles": {
-            "overall": 38.732394366197184
+            "overall": 37.16216216216216
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 44,
+          "sourceSize": 74,
+          "rankInSource": 47,
           "runId": "https://arena.ai/leaderboard/code/webdev:Mistral Large 4",
           "cost": {
-            "usd": 0.38553354,
+            "usd": 0.38354162,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -18347,11 +18371,11 @@
           "rankInSource": 60,
           "runId": "https://arena.ai/leaderboard/chat/text:Mistral Large 4",
           "cost": {
-            "usd": 0.00888587,
+            "usd": 0.00884695,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -18410,23 +18434,24 @@
       "vendor": "Meta",
       "releaseDate": "2026-11-09",
       "openWeights": false,
-      "overall": 45.780881143736245,
+      "overall": 42.447026557196054,
       "rank": null,
       "coverage": {
-        "used": 3,
+        "used": 4,
         "total": 13,
-        "general": 1,
+        "general": 2,
         "coding": 1,
         "agentic": 0,
         "reasoning": 2
       },
       "categories": {
         "general": {
-          "score": null,
-          "rank": null,
-          "sources": 1,
+          "score": 38.782051282051285,
+          "rank": 34,
+          "sources": 2,
           "sourceIds": [
-            "artificial-analysis"
+            "artificial-analysis",
+            "lmarena-text"
           ]
         },
         "coding": {
@@ -18475,23 +18500,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Muse Ember (Max)",
           "modelId": "muse-ember",
-          "score": 1607,
+          "score": 1584,
           "metrics": {},
-          "percentile": 50.70422535211267,
+          "percentile": 43.91891891891892,
           "metricPercentiles": {
-            "overall": 50.70422535211267
+            "overall": 43.91891891891892
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 35,
+          "sourceSize": 74,
+          "rankInSource": 41,
           "runId": "https://arena.ai/leaderboard/code/webdev:Muse Ember (Max)",
           "cost": {
-            "usd": 0.03162169,
+            "usd": 0.0304818,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -18517,11 +18542,38 @@
           "rankInSource": 31,
           "runId": "ZzzwMaWVbrajhuFpSdjWub",
           "costUnavailableReason": "Epoch's run CSV has no paired monetary task cost; token counts and training compute costs are not converted to USD/task."
+        },
+        {
+          "sourceId": "lmarena-text",
+          "rawName": "Muse Ember (Max)",
+          "modelId": "muse-ember",
+          "score": 1471,
+          "metrics": {},
+          "percentile": 39.23076923076923,
+          "metricPercentiles": {
+            "overall": 39.23076923076923
+          },
+          "variant": "Max",
+          "url": "https://arena.ai/leaderboard/chat/text",
+          "sourceSize": 65,
+          "rankInSource": 40,
+          "runId": "https://arena.ai/leaderboard/chat/text:Muse Ember (Max)",
+          "cost": {
+            "usd": 0.0021875,
+            "upperBound": false,
+            "statistic": "median",
+            "sourceUrl": "https://arena.ai/leaderboard/chat/text",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
+            "scope": "Arena · Cost/Task (P50)",
+            "currency": "USD",
+            "unit": "task",
+            "method": "reported",
+            "complete": true
+          }
         }
       ],
       "missingSourceIds": [
         "livebench",
-        "lmarena-text",
         "swebench-pro-v2",
         "terminal-bench-4",
         "hle",
@@ -18649,7 +18701,7 @@
       "name": "Muse Spark 1.1",
       "vendor": "Meta",
       "openWeights": false,
-      "overall": 67.93349336845608,
+      "overall": 67.64085918497685,
       "rank": null,
       "coverage": {
         "used": 4,
@@ -18697,22 +18749,22 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Muse Spark 1.1",
           "modelId": "muse-spark-1-1",
-          "score": 1541,
+          "score": 1542,
           "metrics": {},
-          "percentile": 28.87323943661972,
+          "percentile": 27.7027027027027,
           "metricPercentiles": {
-            "overall": 28.87323943661972
+            "overall": 27.7027027027027
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 51,
+          "sourceSize": 74,
+          "rankInSource": 54,
           "runId": "https://arena.ai/leaderboard/code/webdev:Muse Spark 1.1",
           "cost": {
-            "usd": 0.36202743,
+            "usd": 0.36124382,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -18735,11 +18787,11 @@
           "rankInSource": 13,
           "runId": "https://arena.ai/leaderboard/chat/text:Muse Spark 1.1",
           "cost": {
-            "usd": 0.01854025,
+            "usd": 0.0185358,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -18800,7 +18852,7 @@
       "name": "Muse Spark 1.3",
       "vendor": "Meta",
       "openWeights": false,
-      "overall": 49.3454239767413,
+      "overall": 49.09957954075602,
       "rank": 25,
       "coverage": {
         "used": 6,
@@ -18821,8 +18873,8 @@
           ]
         },
         "coding": {
-          "score": 46.99890519588117,
-          "rank": 32,
+          "score": 46.63013854190325,
+          "rank": 34,
           "sources": 4,
           "sourceIds": [
             "livebench",
@@ -18856,23 +18908,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Muse Spark 1.3 (Max)",
           "modelId": "muse-spark-1-3",
-          "score": 1652,
+          "score": 1651,
           "metrics": {},
-          "percentile": 69.71830985915493,
+          "percentile": 68.24324324324324,
           "metricPercentiles": {
-            "overall": 69.71830985915493
+            "overall": 68.24324324324324
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 22,
+          "sourceSize": 74,
+          "rankInSource": 24,
           "runId": "https://arena.ai/leaderboard/code/webdev:Muse Spark 1.3 (Max)",
           "cost": {
-            "usd": 0.7593895,
+            "usd": 0.75633735,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -19099,11 +19151,11 @@
           "rankInSource": 12,
           "runId": "https://arena.ai/leaderboard/chat/text:Muse Spark 1.3 (Max)",
           "cost": {
-            "usd": 0.0227465,
+            "usd": 0.02269588,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -19162,7 +19214,7 @@
       "vendor": "Meta",
       "releaseDate": "2026-10-15",
       "openWeights": true,
-      "overall": 24.979203939999877,
+      "overall": 24.767936334366077,
       "rank": 46,
       "coverage": {
         "used": 5,
@@ -19182,8 +19234,8 @@
           ]
         },
         "coding": {
-          "score": 22.442059766003428,
-          "rank": 54,
+          "score": 22.08994708994709,
+          "rank": 56,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -19235,23 +19287,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Muse Spark Open (Max)",
           "modelId": "muse-spark-open",
-          "score": 1527,
+          "score": 1522,
           "metrics": {},
-          "percentile": 26.056338028169012,
+          "percentile": 25,
           "metricPercentiles": {
-            "overall": 26.056338028169012
+            "overall": 25
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 53,
+          "sourceSize": 74,
+          "rankInSource": 56,
           "runId": "https://arena.ai/leaderboard/code/webdev:Muse Spark Open (Max)",
           "cost": {
-            "usd": 0.14694775,
+            "usd": 0.14948425,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -19464,7 +19516,7 @@
       "vendor": "Meta",
       "releaseDate": "2026-10-12",
       "openWeights": false,
-      "overall": 72.00522736593398,
+      "overall": 72.0033240541715,
       "rank": 14,
       "coverage": {
         "used": 5,
@@ -19485,7 +19537,7 @@
           ]
         },
         "coding": {
-          "score": 70.95070422535211,
+          "score": 70.94594594594595,
           "rank": 15,
           "sources": 2,
           "sourceIds": [
@@ -19533,23 +19585,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Muse Wonder (Max)",
           "modelId": "muse-wonder",
-          "score": 1646,
+          "score": 1644,
           "metrics": {},
-          "percentile": 66.90140845070422,
+          "percentile": 66.8918918918919,
           "metricPercentiles": {
-            "overall": 66.90140845070422
+            "overall": 66.8918918918919
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 24,
+          "sourceSize": 74,
+          "rankInSource": 25,
           "runId": "https://arena.ai/leaderboard/code/webdev:Muse Wonder (Max)",
           "cost": {
-            "usd": 1.586036,
+            "usd": 1.6009624,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -19592,11 +19644,11 @@
           "rankInSource": 4,
           "runId": "https://arena.ai/leaderboard/chat/text:Muse Wonder (Max)",
           "cost": {
-            "usd": 0.1003036,
+            "usd": 0.0993796,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -19656,7 +19708,7 @@
       "vendor": "Meta",
       "releaseDate": "2026-10-12",
       "openWeights": false,
-      "overall": 73.25229152693942,
+      "overall": 73.41645216645217,
       "rank": null,
       "coverage": {
         "used": 4,
@@ -19677,8 +19729,8 @@
           ]
         },
         "coding": {
-          "score": 68.5427379089351,
-          "rank": 17,
+          "score": 68.76161876161876,
+          "rank": 16,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -19728,13 +19780,13 @@
           "modelId": "muse-wonder-full",
           "score": 1724,
           "metrics": {},
-          "percentile": 83.80281690140845,
+          "percentile": 84.45945945945947,
           "metricPercentiles": {
-            "overall": 83.80281690140845
+            "overall": 84.45945945945947
           },
           "variant": "Max",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
+          "sourceSize": 74,
           "rankInSource": 12,
           "runId": "https://arena.ai/leaderboard/code/webdev:Muse Wonder Full (Max)",
           "costUnavailableReason": "The source does not report a numeric median task cost for this run."
@@ -19939,7 +19991,7 @@
       "categories": {
         "general": {
           "score": 3.8095238095238093,
-          "rank": 50,
+          "rank": 51,
           "sources": 2,
           "sourceIds": [
             "artificial-analysis",
@@ -19948,7 +20000,7 @@
         },
         "coding": {
           "score": 5.952380952380952,
-          "rank": 64,
+          "rank": 66,
           "sources": 2,
           "sourceIds": [
             "livebench",
@@ -20195,7 +20247,7 @@
       "vendor": "Alibaba",
       "releaseDate": "2026-08-14",
       "openWeights": true,
-      "overall": 23.658102460919363,
+      "overall": 23.921393921393918,
       "rank": null,
       "coverage": {
         "used": 3,
@@ -20208,7 +20260,7 @@
       "categories": {
         "general": {
           "score": 11.895604395604396,
-          "rank": 45,
+          "rank": 46,
           "sources": 2,
           "sourceIds": [
             "livebench",
@@ -20216,8 +20268,8 @@
           ]
         },
         "coding": {
-          "score": 37.28202548625084,
-          "rank": 43,
+          "score": 37.676962676962674,
+          "rank": 44,
           "sources": 2,
           "sourceIds": [
             "livebench",
@@ -20248,20 +20300,20 @@
           "modelId": "qwen3-8-27b",
           "score": 1590,
           "metrics": {},
-          "percentile": 47.183098591549296,
+          "percentile": 47.97297297297297,
           "metricPercentiles": {
-            "overall": 47.183098591549296
+            "overall": 47.97297297297297
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 38,
+          "sourceSize": 74,
+          "rankInSource": 39,
           "runId": "https://arena.ai/leaderboard/code/webdev:Qwen3.8-27B",
           "cost": {
-            "usd": 0.4111174,
+            "usd": 0.40993908,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -20434,11 +20486,11 @@
           "rankInSource": 57,
           "runId": "https://arena.ai/leaderboard/chat/text:Qwen3.8-27B",
           "cost": {
-            "usd": 0.0084619,
+            "usd": 0.008394,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -20466,7 +20518,7 @@
       "name": "Qwen3.8 Flash Next",
       "vendor": "Alibaba",
       "openWeights": false,
-      "overall": 60.56338028169014,
+      "overall": 60.810810810810814,
       "rank": null,
       "coverage": {
         "used": 1,
@@ -20509,22 +20561,22 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Qwen3.8-Flash-Next",
           "modelId": "qwen3-8-flash-next",
-          "score": 1626,
+          "score": 1625,
           "metrics": {},
-          "percentile": 60.56338028169014,
+          "percentile": 60.810810810810814,
           "metricPercentiles": {
-            "overall": 60.56338028169014
+            "overall": 60.810810810810814
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 28,
+          "sourceSize": 74,
+          "rankInSource": 29,
           "runId": "https://arena.ai/leaderboard/code/webdev:Qwen3.8-Flash-Next",
           "cost": {
-            "usd": 0.17791525,
+            "usd": 0.17828355,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -20555,7 +20607,7 @@
       "vendor": "Alibaba",
       "releaseDate": "2026-09-02",
       "openWeights": false,
-      "overall": 61.166905009918224,
+      "overall": 61.11773612272117,
       "rank": 19,
       "coverage": {
         "used": 6,
@@ -20576,8 +20628,8 @@
           ]
         },
         "coding": {
-          "score": 46.473284149340486,
-          "rank": 34,
+          "score": 46.374946374946376,
+          "rank": 35,
           "sources": 3,
           "sourceIds": [
             "livebench",
@@ -20608,24 +20660,24 @@
       "sources": [
         {
           "sourceId": "code-arena-webdev",
-          "rawName": "Qwen3.8-Max (0902)",
+          "rawName": "Qwen3.8-Max",
           "modelId": "qwen3-8-max",
-          "score": 1673,
+          "score": 1671,
           "metrics": {},
-          "percentile": 73.94366197183099,
+          "percentile": 73.64864864864865,
           "metricPercentiles": {
-            "overall": 73.94366197183099
+            "overall": 73.64864864864865
           },
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 19,
-          "runId": "https://arena.ai/leaderboard/code/webdev:Qwen3.8-Max (0902)",
+          "sourceSize": 74,
+          "rankInSource": 20,
+          "runId": "https://arena.ai/leaderboard/code/webdev:Qwen3.8-Max",
           "cost": {
-            "usd": 1.890171,
+            "usd": 2.300044,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -20817,11 +20869,11 @@
           "rankInSource": 22,
           "runId": "https://arena.ai/leaderboard/chat/text:Qwen3.8-Max",
           "cost": {
-            "usd": 0.018696,
+            "usd": 0.0188,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -20899,20 +20951,20 @@
       "vendor": "Alibaba",
       "releaseDate": "2026-12-04",
       "openWeights": true,
-      "overall": 20.714285714285715,
+      "overall": 25.746460746460752,
       "rank": null,
       "coverage": {
-        "used": 2,
+        "used": 3,
         "total": 13,
         "general": 2,
-        "coding": 1,
+        "coding": 2,
         "agentic": 1,
         "reasoning": 2
       },
       "categories": {
         "general": {
           "score": 20.714285714285715,
-          "rank": 40,
+          "rank": 41,
           "sources": 2,
           "sourceIds": [
             "artificial-analysis",
@@ -20920,11 +20972,12 @@
           ]
         },
         "coding": {
-          "score": null,
-          "rank": null,
-          "sources": 1,
+          "score": 44.691119691119695,
+          "rank": 37,
+          "sources": 2,
           "sourceIds": [
-            "livebench"
+            "livebench",
+            "code-arena-webdev"
           ]
         },
         "agentic": {
@@ -20962,6 +21015,33 @@
           "rankInSource": 27,
           "runId": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
           "costUnavailableReason": "Task-cost methodology not verified for Intelligence Index v5.0.2."
+        },
+        {
+          "sourceId": "code-arena-webdev",
+          "rawName": "Qwen4-35B-A3B",
+          "modelId": "qwen4-35b-a3b",
+          "score": 1563,
+          "metrics": {},
+          "percentile": 35.810810810810814,
+          "metricPercentiles": {
+            "overall": 35.810810810810814
+          },
+          "url": "https://arena.ai/leaderboard/code/webdev",
+          "sourceSize": 74,
+          "rankInSource": 48,
+          "runId": "https://arena.ai/leaderboard/code/webdev:Qwen4-35B-A3B",
+          "cost": {
+            "usd": 0.03962316,
+            "upperBound": false,
+            "statistic": "median",
+            "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
+            "scope": "Arena · Cost/Task (P50)",
+            "currency": "USD",
+            "unit": "task",
+            "method": "reported",
+            "complete": true
+          }
         },
         {
           "sourceId": "livebench",
@@ -21121,7 +21201,6 @@
         "hle",
         "gso",
         "arc-agi-3",
-        "code-arena-webdev",
         "mcp-atlas",
         "cursorbench",
         "tau3-banking",
@@ -21135,7 +21214,7 @@
       "vendor": "Alibaba",
       "releaseDate": "2026-11-16",
       "openWeights": false,
-      "overall": 67.1281076288238,
+      "overall": 67.24944375368105,
       "rank": null,
       "coverage": {
         "used": 4,
@@ -21156,8 +21235,8 @@
           ]
         },
         "coding": {
-          "score": 58.895036887994635,
-          "rank": 22,
+          "score": 59.13770913770914,
+          "rank": 23,
           "sources": 2,
           "sourceIds": [
             "livebench",
@@ -21204,23 +21283,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Qwen4-Max (xHigh)",
           "modelId": "qwen4-max",
-          "score": 1752,
+          "score": 1749,
           "metrics": {},
-          "percentile": 88.02816901408451,
+          "percentile": 88.51351351351352,
           "metricPercentiles": {
-            "overall": 88.02816901408451
+            "overall": 88.51351351351352
           },
           "variant": "xHigh",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
+          "sourceSize": 74,
           "rankInSource": 9,
           "runId": "https://arena.ai/leaderboard/code/webdev:Qwen4-Max (xHigh)",
           "cost": {
-            "usd": 4.18408395,
+            "usd": 2.19952725,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -21416,7 +21495,7 @@
       "name": "Step 5",
       "vendor": "StepFun",
       "releaseDate": "2026-09-18",
-      "overall": 29.880436464943507,
+      "overall": 30.17782892782893,
       "rank": null,
       "coverage": {
         "used": 4,
@@ -21429,7 +21508,7 @@
       "categories": {
         "general": {
           "score": 27.3992673992674,
-          "rank": 38,
+          "rank": 39,
           "sources": 3,
           "sourceIds": [
             "artificial-analysis",
@@ -21438,8 +21517,8 @@
           ]
         },
         "coding": {
-          "score": 28.781019450033533,
-          "rank": 46,
+          "score": 29.37580437580438,
+          "rank": 48,
           "sources": 2,
           "sourceIds": [
             "livebench",
@@ -21485,23 +21564,23 @@
           "sourceId": "code-arena-webdev",
           "rawName": "Step 5 Preview (High)",
           "modelId": "step-5",
-          "score": 1570,
+          "score": 1572,
           "metrics": {},
-          "percentile": 37.32394366197183,
+          "percentile": 38.513513513513516,
           "metricPercentiles": {
-            "overall": 37.32394366197183
+            "overall": 38.513513513513516
           },
           "variant": "High",
           "url": "https://arena.ai/leaderboard/code/webdev",
-          "sourceSize": 71,
-          "rankInSource": 45,
+          "sourceSize": 74,
+          "rankInSource": 46,
           "runId": "https://arena.ai/leaderboard/code/webdev:Step 5 Preview (High)",
           "cost": {
-            "usd": 0.86052635,
+            "usd": 0.8510985,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
-            "fetchedAt": "2026-11-26T22:39:52.882Z",
+            "fetchedAt": "2026-12-06T22:29:33.846Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
@@ -21674,11 +21753,11 @@
           "rankInSource": 52,
           "runId": "https://arena.ai/leaderboard/chat/text:Step 5 Preview",
           "cost": {
-            "usd": 0.012458,
+            "usd": 0.0124642,
             "upperBound": false,
             "statistic": "median",
             "sourceUrl": "https://arena.ai/leaderboard/chat/text",
-            "fetchedAt": "2026-11-26T22:39:43.088Z",
+            "fetchedAt": "2026-12-06T22:29:26.684Z",
             "scope": "Arena · Cost/Task (P50)",
             "currency": "USD",
             "unit": "task",
