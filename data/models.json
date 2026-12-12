@@ -856,5 +856,45 @@
     "aliases": [
       "tufa labs"
     ]
+  },
+  {
+    "id": "gpt-6-3-astra",
+    "name": "GPT-6.3 Astra",
+    "vendor": "OpenAI",
+    "releaseDate": "2026-12-11",
+    "openWeights": false,
+    "aliases": [
+      "gpt 6 3 astra"
+    ]
+  },
+  {
+    "id": "ling-3-2-flash",
+    "name": "Ling 3.2 Flash",
+    "vendor": "InclusionAI",
+    "releaseDate": "2026-12-05",
+    "openWeights": true,
+    "aliases": [
+      "ling 3 2 flash"
+    ]
+  },
+  {
+    "id": "muse-ember-1-1",
+    "name": "Muse Ember 1.1",
+    "vendor": "Meta",
+    "releaseDate": "2026-12-08",
+    "openWeights": false,
+    "aliases": [
+      "muse ember 1 1"
+    ]
+  },
+  {
+    "id": "solar-mini-4-5",
+    "name": "Solar Mini 4.5",
+    "vendor": "Upstage",
+    "releaseDate": "2026-12-08",
+    "openWeights": false,
+    "aliases": [
+      "solar mini 4 5"
+    ]
   }
 ]
