@@ -2,6 +2,7 @@ node_modules/
 dist/
 .astro/
 .vercel/
+.wrangler/
 .playwright-mcp/
 .DS_Store
 *.log

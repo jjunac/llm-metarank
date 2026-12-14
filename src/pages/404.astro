@@ -1,0 +1,41 @@
+---
+import Base from "../layouts/Base.astro";
+import { leaderboard } from "../lib/data";
+---
+
+<Base
+  title="Page not found — LLM MetaRank"
+  description="This page is not on the board. Return to the LLM MetaRank leaderboard or read the methodology."
+  data={leaderboard}
+>
+  <section class="paper-grid border-b border-line">
+    <div class="container-page flex min-h-[60vh] flex-col justify-center py-20 sm:py-28">
+      <div class="max-w-2xl">
+        <div class="eyebrow mb-4">404 · Off the board</div>
+        <h1 class="display text-6xl leading-[0.92] sm:text-8xl">
+          This page isn't <span class="italic text-accent">ranked</span>.
+        </h1>
+        <p class="mt-6 max-w-xl text-base leading-7 text-muted sm:text-lg sm:leading-8">
+          The URL may have moved, or it never made the cut. Head back to the leaderboard to see where
+          the models actually stand.
+        </p>
+        <div class="mt-8 flex flex-wrap items-center gap-3">
+          <a
+            href="/#leaderboard"
+            class="focus-ring inline-flex items-center gap-2 rounded-full bg-ink px-5 py-3 text-xs font-semibold text-paper transition-transform hover:-translate-y-0.5"
+          >
+            Back to the leaderboard
+            <span aria-hidden="true">↓</span>
+          </a>
+          <a
+            href="/methodology"
+            class="focus-ring inline-flex items-center gap-2 rounded-full border border-line bg-surface/60 px-5 py-3 text-xs font-medium text-muted transition-colors hover:border-ink hover:text-ink"
+          >
+            Read the methodology
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>

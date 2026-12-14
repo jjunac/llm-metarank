@@ -60,12 +60,20 @@ npm run data:review               # show unmapped model names per source
 npm run dev                       # local Astro dev server
 npm run build                     # static build in dist/
 npm run preview                   # preview the static build
+npm run deploy                    # build and deploy dist/ to Cloudflare Workers
 npm run check                     # typecheck + tests + data validation + build
 ```
 
 Raw snapshots are fetched locally and are git-ignored. On a fresh clone, run
 `npm run data:refresh -- --fetch-only` before `data:build`, `data:check`, `data:register`, or
 `npm run check`.
+
+## Deployment
+
+The production target is a Cloudflare Worker with static assets. `wrangler.jsonc` points Wrangler at
+`dist/`; `npm run deploy` builds and deploys from a local machine. The Git-connected Worker uses
+`npm run build` and `npx wrangler deploy`. `public/_headers` marks `/_astro/*` as immutable, and
+`src/pages/404.astro` is served for unknown routes. There is no Astro adapter and no server runtime.
 
 ## How the score works
 

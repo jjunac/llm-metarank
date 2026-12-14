@@ -12,6 +12,9 @@ adding a source.
   `npm run typecheck`, `npm run data:check`.
 - There is no CI, lint, or formatter config; `npm run check` is the only automated gate.
   Node >= 22.23.4 is required.
+- `npm run deploy` builds and deploys `dist/` to Cloudflare Workers. `wrangler.jsonc` configures
+  static assets only; there is no Astro adapter. Git-connected builds run `npm run build` and
+  `npx wrangler deploy`.
 - Vitest runs in Node (no jsdom). React component tests use `renderToStaticMarkup` from
   `react-dom/server`.
 
