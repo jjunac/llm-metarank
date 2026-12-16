@@ -54,6 +54,7 @@ npm run data:refresh -- --only=cursorbench
 npm run data:refresh -- --only=tau3-banking
 npm run data:refresh -- --only=frontiermath
 npm run data:refresh -- --fetch-only   # fetch snapshots only, no build/commit/push
+npm run data:refresh -- --concurrency=4  # override the default 8 parallel source fetches
 
 npm run data:check                # validate the dataset, coverage, ranks, and snapshots
 npm run data:review               # show unmapped model names per source
@@ -221,9 +222,10 @@ src/
 ## Refresh behavior
 
 `npm run data:refresh` first checks that the git working tree is clean, so unrelated changes cannot
-be mixed into the generated data commit. It then fetches each source, writes a dated snapshot and
-`latest.json`, automatically registers any newly discovered current-cohort or recent models in
-`data/models.json`, and rebuilds `data/leaderboard.json`. Finally it stages `data/`, commits with
+be mixed into the generated data commit. It then fetches sources in parallel (8 at a time by default;
+set `--concurrency=N` to change), writes a dated snapshot and `latest.json` per source, automatically
+registers any newly discovered current-cohort or recent models in `data/models.json`, and rebuilds
+`data/leaderboard.json`. Finally it stages `data/`, commits with
 `chore: update data`, and pushes. When the refresh produces no changes, the commit and push are
 skipped. Snapshots are git-ignored, so only generated files under `data/` are committed.
 `--fetch-only` skips the clean check and leaves the changes uncommitted.

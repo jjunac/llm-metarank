@@ -1,7 +1,7 @@
 import { execFileSync } from "node:child_process";
 import { resolve } from "node:path";
 import type { SourceConfig, SourceSnapshot } from "./types.js";
-import { DATA_DIR, ROOT, readJson } from "./util.js";
+import { DATA_DIR, ROOT, mapWithConcurrency, readJson } from "./util.js";
 import { refreshSource } from "./refresh-source.js";
 import { loadModelRegistry, matchModel } from "./normalize/models.js";
 import { registerNewModels } from "./normalize/register.js";
@@ -69,6 +69,13 @@ async function main(): Promise<void> {
   const fetchOnly = args.has("--fetch-only");
   const onlyArg = [...args].find((arg) => arg.startsWith("--only="));
   const only = onlyArg?.split("=")[1];
+  const concurrencyArg = [...args].find((arg) => arg.startsWith("--concurrency="));
+  const concurrency = concurrencyArg === undefined
+    ? 8
+    : Number(concurrencyArg.slice("--concurrency=".length));
+  if (!Number.isInteger(concurrency) || concurrency < 1) {
+    throw new Error(`Invalid --concurrency value "${concurrencyArg}" (expected a positive integer)`);
+  }
 
   if (!fetchOnly) assertCleanWorkingTree();
 
@@ -77,33 +84,35 @@ async function main(): Promise<void> {
   if (only && selected.length === 0) {
     throw new Error(`Unknown source "${only}"`);
   }
+  for (const source of selected) {
+    if (!FETCHERS[source.id]) throw new Error(`No fetcher registered for ${source.id}`);
+  }
 
   const registry = await loadModelRegistry();
-  const failed: string[] = [];
 
-  for (const source of selected) {
-    const fetcher = FETCHERS[source.id];
-    if (!fetcher) throw new Error(`No fetcher registered for ${source.id}`);
-
-    process.stdout.write(`\n→ ${source.shortName}... `);
-    const result = await refreshSource(source.id, fetcher);
+  const results = await mapWithConcurrency(selected, concurrency, async (source) => {
+    const result = await refreshSource(source.id, FETCHERS[source.id]);
+    const lines: string[] = [];
     if (result.ok) {
       const { snapshot } = result;
       const mapped = new Set(snapshot.entries.map((entry) => matchModel(registry, entry.rawName)).filter(Boolean));
       const unmapped = [...new Set(snapshot.entries.filter((entry) => !matchModel(registry, entry.rawName)).map((entry) => entry.rawName))];
-      console.log(`${snapshot.entries.length} rows · ${mapped.size} tracked models${snapshot.sourceUpdatedAt ? ` · data ${snapshot.sourceUpdatedAt}` : ""}${snapshot.benchmarkRelease ? ` · benchmark release ${snapshot.benchmarkRelease}` : ""}`);
-      for (const warning of snapshot.warnings) console.log(`  ! ${warning}`);
-      if (unmapped.length) console.log(`  ? ${unmapped.length} unregistered names: ${unmapped.slice(0, 5).join("; ")}${unmapped.length > 5 ? "; … (npm run data:review)" : ""}`);
+      lines.push(`→ ${source.shortName}... ${snapshot.entries.length} rows · ${mapped.size} tracked models${snapshot.sourceUpdatedAt ? ` · data ${snapshot.sourceUpdatedAt}` : ""}${snapshot.benchmarkRelease ? ` · benchmark release ${snapshot.benchmarkRelease}` : ""}`);
+      for (const warning of snapshot.warnings) lines.push(`  ! ${warning}`);
+      if (unmapped.length) lines.push(`  ? ${unmapped.length} unregistered names: ${unmapped.slice(0, 5).join("; ")}${unmapped.length > 5 ? "; … (npm run data:review)" : ""}`);
     } else {
-      failed.push(source.id);
-      console.log(`FAILED: ${result.error}`);
+      lines.push(`→ ${source.shortName}... FAILED: ${result.error}`);
       if (result.snapshot) {
-        console.log(`  using last good snapshot from ${result.snapshot.fetchedAt}`);
+        lines.push(`  using last good snapshot from ${result.snapshot.fetchedAt}`);
       } else {
-        console.log("  no previous snapshot available");
+        lines.push("  no previous snapshot available");
       }
     }
-  }
+    process.stdout.write(`\n${lines.join("\n")}\n`);
+    return { id: source.id, ok: result.ok };
+  });
+
+  const failed = results.filter((result) => !result.ok).map((result) => result.id);
 
   if (!fetchOnly) {
     const registered = await registerNewModels();
