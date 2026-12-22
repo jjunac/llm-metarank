@@ -896,5 +896,133 @@
     "aliases": [
       "solar mini 4 5"
     ]
+  },
+  {
+    "id": "claude-opus-5-6",
+    "name": "Claude Opus 5.6",
+    "vendor": "Anthropic",
+    "releaseDate": "2026-12-21",
+    "openWeights": false,
+    "aliases": [
+      "claude opus 5 6",
+      "opus 5 6"
+    ]
+  },
+  {
+    "id": "claude-sonnet-5-6",
+    "name": "Claude Sonnet 5.6",
+    "vendor": "Anthropic",
+    "releaseDate": "2026-12-21",
+    "openWeights": false,
+    "aliases": [
+      "claude sonnet 5 6",
+      "sonnet 5 6"
+    ]
+  },
+  {
+    "id": "gemini-argon",
+    "name": "Gemini Argon",
+    "vendor": "Google",
+    "aliases": [
+      "gemini argon"
+    ]
+  },
+  {
+    "id": "gemini-carbon",
+    "name": "Gemini Carbon",
+    "vendor": "Google",
+    "aliases": [
+      "gemini carbon"
+    ]
+  },
+  {
+    "id": "gemini-helium",
+    "name": "Gemini Helium",
+    "vendor": "Google",
+    "releaseDate": "2026-12-18",
+    "openWeights": false,
+    "aliases": [
+      "gemini helium"
+    ]
+  },
+  {
+    "id": "gemini-hydrogen",
+    "name": "Gemini Hydrogen",
+    "vendor": "Google",
+    "aliases": [
+      "gemini hydrogen"
+    ]
+  },
+  {
+    "id": "gemini-neon",
+    "name": "Gemini Neon",
+    "vendor": "Google",
+    "aliases": [
+      "gemini neon"
+    ]
+  },
+  {
+    "id": "gemma-4-31b-it-qat",
+    "name": "Gemma 4 31B IT QAT",
+    "vendor": "Google",
+    "releaseDate": "2026-06-05",
+    "aliases": [
+      "gemma 4 31b it qat"
+    ]
+  },
+  {
+    "id": "gpt-ada",
+    "name": "GPT-Ada",
+    "vendor": "OpenAI",
+    "releaseDate": "2026-12-21",
+    "aliases": [
+      "gpt ada"
+    ]
+  },
+  {
+    "id": "mistral-5-flash",
+    "name": "Mistral 5 Flash",
+    "vendor": "Mistral",
+    "releaseDate": "2026-12-17",
+    "openWeights": true,
+    "aliases": [
+      "mistral 5 flash"
+    ]
+  },
+  {
+    "id": "mistral-5-nano",
+    "name": "Mistral 5 Nano",
+    "vendor": "Mistral",
+    "releaseDate": "2026-12-17",
+    "aliases": [
+      "mistral 5 nano"
+    ]
+  },
+  {
+    "id": "muse-ember-1-0",
+    "name": "Muse Ember 1.0",
+    "vendor": "Meta",
+    "aliases": [
+      "muse ember 1 0"
+    ]
+  },
+  {
+    "id": "muse-glimmer-1-5",
+    "name": "Muse Glimmer 1.5",
+    "vendor": "Meta",
+    "releaseDate": "2026-12-18",
+    "openWeights": true,
+    "aliases": [
+      "muse glimmer 1 5"
+    ]
+  },
+  {
+    "id": "muse-glimmer-1-5-int4",
+    "name": "Muse Glimmer 1.5 INT4",
+    "vendor": "Meta",
+    "releaseDate": "2026-12-18",
+    "aliases": [
+      "muse glimmer 1 5 int4"
+    ]
   }
 ]
